@@ -1,0 +1,17 @@
+import pandas as pd
+# import numpy as np 
+customers=pd.read_csv('customers.csv')
+orders=pd.read_csv('orders.csv')
+products=pd.read_csv('products.csv')
+print(customers.head())
+print(orders.head())
+print(products.head())
+print(customers.shape)
+print(orders.shape)
+print(products.shape)
+print(customers.info())
+print(orders.info())
+print(products.info())
+print(customers.describe())
+print(orders.describe())
+print(products.describe())

@@ -1,0 +1,521 @@
+Order_ID,Order_Date,Customer_ID,Product_ID,Quantity,Discount_Rate,Order_Status,Sales_Channel,Payment_Method,Unit_Price_NPR,Total_Amount_NPR,Year,Month,Gross_Sales,Net_Sales,Customer_Name,City,Customer_Segment,Category,Product_Name
+O5001,2025-01-02,C1171,P107,3,0.15,Delivered,Website,eSewa,900.0,2295.0,2025.0,January,2700.0,2295.0,Customer_171,Pokhara,Regular,Accessories,Water Bottle
+O5002,2025-01-16,C1180,P108,4,0.0,Cancelled,Website,eSewa,6500.0,26000.0,2025.0,January,26000.0,26000.0,Customer_180,Chitwan,Regular,Fashion,Running Shoes
+O5003,2025-03-21,C1107,P108,3,0.1,Delivered,Website,eSewa,6500.0,17550.0,2025.0,March,19500.0,17550.0,Customer_107,Lalitpur,Regular,Fashion,Running Shoes
+O5004,2025-11-19,C1122,P108,1,0.1,Cancelled,Marketplace,Khalti,6500.0,5850.0,2025.0,November,6500.0,5850.0,Customer_122,Biratnagar,Regular,Fashion,Running Shoes
+O5005,2025-06-17,C1047,P107,2,0.1,Delivered,Website,Khalti,900.0,1620.0,2025.0,June,1800.0,1620.0,Customer_047,Pokhara,Regular,Accessories,Water Bottle
+O5006,2025-09-16,C1147,P109,3,0.05,Delivered,Mobile App,Khalti,1200.0,3420.0,2025.0,September,3600.0,3420.0,Customer_147,Pokhara,Premium,Fashion,T-Shirt
+O5007,2025-05-31,C1121,P107,1,0.1,Returned,Mobile App,eSewa,900.0,810.0,2025.0,May,900.0,810.0,Customer_121,Bhaktapur,Premium,Accessories,Water Bottle
+O5008,2025-03-05,C1163,P101,4,0.0,Delivered,Website,eSewa,65000.0,260000.0,2025.0,March,260000.0,260000.0,Customer_163,Kathmandu,Premium,Electronics,Laptop
+O5009,2025-05-16,C1049,P101,4,0.0,Delivered,Mobile App,Cash on Delivery,65000.0,260000.0,2025.0,May,260000.0,260000.0,Customer_049,Biratnagar,Premium,Electronics,Laptop
+O5010,2025-02-03,C1142,P112,4,0.0,Delivered,Website,Khalti,9500.0,38000.0,2025.0,February,38000.0,38000.0,Customer_142,Lalitpur,Regular,Furniture,Bookshelf
+O5011,2025-10-09,C1085,P111,1,0.1,Delivered,Marketplace,Cash on Delivery,28000.0,25200.0,2025.0,October,28000.0,25200.0,Customer_085,Kathmandu,VIP,Electronics,Tablet
+O5012,2025-03-08,C1034,P108,3,0.05,Processing,Marketplace,eSewa,6500.0,18525.0,2025.0,March,19500.0,18525.0,Customer_034,Pokhara,Premium,Fashion,Running Shoes
+O5013,2025-05-18,C1031,P103,3,0.0,Delivered,Mobile App,eSewa,3500.0,10500.0,2025.0,May,10500.0,10500.0,Customer_031,Chitwan,Premium,Electronics,Headphones
+O5014,2025-12-24,C1102,P110,3,0.15,Delivered,Mobile App,eSewa,8500.0,21675.0,2025.0,December,25500.0,21675.0,Customer_102,Biratnagar,Regular,Accessories,Watch
+O5015,2025-08-05,C1058,P102,4,0.05,Cancelled,Website,Khalti,42000.0,159600.0,2025.0,August,168000.0,159600.0,Customer_058,Bhaktapur,Premium,Electronics,Smartphone
+O5016,2025-06-17,C1019,P105,2,0.05,Delivered,Marketplace,Khalti,18000.0,34200.0,2025.0,June,36000.0,34200.0,Customer_019,Chitwan,Regular,Furniture,Desk
+O5017,2025-07-18,C1077,P104,3,0.05,Delivered,Website,Cash on Delivery,12500.0,32062.5,2025.0,July,37500.0,35625.0,Customer_077,Pokhara,Premium,Furniture,Office Chair
+O5018,2025-10-14,C1118,P101,3,0.0,Delivered,Website,Khalti,65000.0,195000.0,2025.0,October,195000.0,195000.0,Customer_118,Biratnagar,Premium,Electronics,Laptop
+O5019,2025-04-03,C1058,P110,4,0.1,Delivered,Website,Khalti,8500.0,30600.0,2025.0,April,34000.0,30600.0,Customer_058,Bhaktapur,Premium,Accessories,Watch
+O5020,2025-08-21,C1172,P107,4,0.05,Delivered,Mobile App,Cash on Delivery,900.0,3420.0,2025.0,August,3600.0,3420.0,Customer_172,Lalitpur,Regular,Accessories,Water Bottle
+O5021,2025-11-15,C1141,P104,2,0.0,Delivered,Mobile App,eSewa,12500.0,25000.0,2025.0,November,25000.0,25000.0,Customer_141,Lalitpur,VIP,Furniture,Office Chair
+O5022,2025-07-28,C1093,P107,4,0.2,Delivered,Mobile App,Khalti,900.0,2880.0,2025.0,July,3600.0,2880.0,Customer_093,Lalitpur,Regular,Accessories,Water Bottle
+O5023,2025-06-12,C1169,P101,1,0.15,Delivered,Mobile App,Khalti,65000.0,55250.0,2025.0,June,65000.0,55250.0,Customer_169,Pokhara,Regular,Electronics,Laptop
+O5024,2025-02-22,C1078,P106,2,0.1,Delivered,Website,Khalti,2800.0,5040.0,2025.0,February,5600.0,5040.0,Customer_078,Biratnagar,Regular,Accessories,Backpack
+O5025,2025-04-01,C1026,P107,3,0.15,Returned,Marketplace,eSewa,900.0,2295.0,2025.0,April,2700.0,2295.0,Customer_026,Kathmandu,Regular,Accessories,Water Bottle
+O5026,2025-12-12,C1007,P105,0,0.15,Delivered,Mobile App,Cash on Delivery,18000.0,15300.0,2025.0,December,0.0,0.0,Customer_007,Chitwan,Regular,Furniture,Desk
+O5027,2025-07-17,C1169,P110,2,0.0,Delivered,Mobile App,Card,8500.0,17000.0,2025.0,July,17000.0,17000.0,Customer_169,Pokhara,Regular,Accessories,Watch
+O5028,2025-04-20,C1173,P103,3,0.1,Processing,Website,eSewa,3500.0,9450.0,2025.0,April,10500.0,9450.0,Customer_173,Kathmandu,Regular,Electronics,Headphones
+O5029,2025-06-02,C1134,P102,3,0.1,Delivered,Marketplace,Cash on Delivery,42000.0,113400.0,2025.0,June,126000.0,113400.0,Customer_134,Pokhara,Regular,Electronics,Smartphone
+O5030,2025-07-30,C1019,P107,1,0.0,Delivered,Website,Cash on Delivery,900.0,900.0,2025.0,July,900.0,900.0,Customer_019,Chitwan,Regular,Accessories,Water Bottle
+O5031,2025-07-16,C1053,P111,2,0.0,Delivered,Website,eSewa,28000.0,56000.0,2025.0,July,56000.0,56000.0,Customer_053,Chitwan,VIP,Electronics,Tablet
+O5032,2025-09-13,C1008,P105,1,0.0,Delivered,Mobile App,Cash on Delivery,18000.0,18000.0,2025.0,September,18000.0,18000.0,Customer_008,Chitwan,Regular,Furniture,Desk
+O5033,2025-04-04,C1010,P101,3,0.1,Returned,Website,Cash on Delivery,65000.0,175500.0,2025.0,April,195000.0,175500.0,Customer_010,Lalitpur,Regular,Electronics,Laptop
+O5034,,C1045,P112,2,0.1,Cancelled,Website,Card,9500.0,17100.0,,,19000.0,17100.0,Customer_045,Butwal,Regular,Furniture,Bookshelf
+O5035,2025-06-11,C1103,P106,3,0.1,Delivered,Mobile App,Card,2800.0,7560.0,2025.0,June,8400.0,7560.0,Customer_103,Kathmandu,Regular,Accessories,Backpack
+O5036,2025-12-10,C1012,P103,3,0.0,Delivered,Website,eSewa,3500.0,10500.0,2025.0,December,10500.0,10500.0,Customer_012,Dharan,Regular,Electronics,Headphones
+O5037,2025-02-27,C1178,P108,4,0.0,Delivered,Marketplace,Khalti,6500.0,26000.0,2025.0,February,26000.0,26000.0,Customer_178,Dharan,Premium,Fashion,Running Shoes
+O5038,2025-02-24,C1082,P104,1,0.05,Delivered,Website,Khalti,12500.0,11875.0,2025.0,February,12500.0,11875.0,Customer_082,Pokhara,Premium,Furniture,Office Chair
+O5039,2025-06-18,C1048,P112,4,0.05,Delivered,Mobile App,eSewa,9500.0,36100.0,2025.0,June,38000.0,36100.0,Customer_048,Unavailable,Regular,Furniture,Bookshelf
+O5040,2025-07-05,C1093,P104,1,0.15,Delivered,Mobile App,Khalti,12500.0,10625.0,2025.0,July,12500.0,10625.0,Customer_093,Lalitpur,Regular,Furniture,Office Chair
+O5041,2025-09-10,C1143,P107,1,0.15,Delivered,Mobile App,Card,900.0,765.0,2025.0,September,900.0,765.0,Customer_143,Dharan,Regular,Accessories,Water Bottle
+O5042,2025-05-28,C1057,P107,1,0.15,Delivered,Mobile App,eSewa,900.0,765.0,2025.0,May,900.0,765.0,Customer_057,Lalitpur,Regular,Accessories,Water Bottle
+O5043,2025-11-30,C1009,P103,1,0.15,Delivered,Mobile App,Khalti,3500.0,2975.0,2025.0,November,3500.0,2975.0,Customer_009,Kathmandu,Premium,Electronics,Headphones
+O5044,2025-06-23,C1010,P106,4,0.2,Delivered,Marketplace,Cash on Delivery,2800.0,8960.0,2025.0,June,11200.0,8960.0,Customer_010,Lalitpur,Regular,Accessories,Backpack
+O5045,2025-02-17,C1154,P102,1,0.05,Delivered,Website,Khalti,42000.0,39900.0,2025.0,February,42000.0,39900.0,Customer_154,Bhaktapur,Premium,Electronics,Smartphone
+O5046,2025-02-13,C1021,P108,3,0.0,Delivered,Website,Khalti,6500.0,19500.0,2025.0,February,19500.0,19500.0,Customer_021,Chitwan,Premium,Fashion,Running Shoes
+O5047,2025-12-22,C1115,P110,2,0.0,Cancelled,Mobile App,Card,8500.0,17000.0,2025.0,December,17000.0,17000.0,Customer_115,Kathmandu,Premium,Accessories,Watch
+O5048,2025-02-18,C1070,P112,1,0.05,Delivered,Marketplace,Khalti,9500.0,9025.0,2025.0,February,9500.0,9025.0,Customer_070,Lalitpur,Regular,Furniture,Bookshelf
+O5049,2025-12-12,C1140,P104,2,0.0,Cancelled,Website,eSewa,12500.0,25000.0,2025.0,December,25000.0,25000.0,Customer_140,Kathmandu,VIP,Furniture,Office Chair
+O5050,2025-04-12,C1011,P104,1,0.0,Delivered,Mobile App,eSewa,12500.0,12500.0,2025.0,April,12500.0,12500.0,Customer_011,Pokhara,VIP,Furniture,Office Chair
+O5051,2025-02-04,C1162,P107,2,0.2,Cancelled,Marketplace,Card,900.0,1440.0,2025.0,February,1800.0,1440.0,Customer_162,Butwal,VIP,Accessories,Water Bottle
+O5052,2025-04-22,C1126,P109,3,0.0,Delivered,Mobile App,eSewa,1200.0,3600.0,2025.0,April,3600.0,3600.0,Customer_126,Lalitpur,Regular,Fashion,T-Shirt
+O5053,2025-08-13,C1081,P112,3,0.2,Delivered,Marketplace,Khalti,9500.0,22800.0,2025.0,August,28500.0,22800.0,Customer_081,Biratnagar,Regular,Furniture,Bookshelf
+O5054,2025-06-06,C1038,P101,2,0.1,Delivered,Mobile App,eSewa,65000.0,117000.0,2025.0,June,130000.0,117000.0,Customer_038,Lalitpur,Regular,Electronics,Laptop
+O5055,2025-10-14,C1176,P103,4,0.1,Delivered,Mobile App,Khalti,3500.0,12600.0,2025.0,October,14000.0,12600.0,Customer_176,Kathmandu,Regular,Electronics,Headphones
+O5056,2025-08-12,C1055,P104,3,0.1,Delivered,Website,Card,12500.0,33750.0,2025.0,August,37500.0,33750.0,Customer_055,Biratnagar,VIP,Furniture,Office Chair
+O5057,2025-05-27,C1089,P104,2,0.0,Delivered,Marketplace,Khalti,12500.0,25000.0,2025.0,May,25000.0,25000.0,Customer_089,Kathmandu,Regular,Furniture,Office Chair
+O5058,2025-08-20,C1071,P106,2,0.1,Delivered,Website,Card,2800.0,5040.0,2025.0,August,5600.0,5040.0,Customer_071,Kathmandu,Premium,Accessories,Backpack
+O5059,2025-12-21,C1042,P111,1,0.0,Delivered,Mobile App,eSewa,28000.0,28000.0,2025.0,December,28000.0,28000.0,Customer_042,Butwal,Regular,Electronics,Tablet
+O5060,2025-05-31,C1075,P101,4,0.15,Delivered,Website,Khalti,65000.0,221000.0,2025.0,May,260000.0,221000.0,Customer_075,Kathmandu,Regular,Electronics,Laptop
+O5061,2025-02-26,C1028,P110,4,0.0,Delivered,Mobile App,Card,8500.0,34000.0,2025.0,February,34000.0,34000.0,Customer_028,Kathmandu,Premium,Accessories,Watch
+O5062,2025-05-30,C1001,P108,2,0.0,Delivered,Mobile App,Khalti,6500.0,13000.0,2025.0,May,13000.0,13000.0,Customer_001,Chitwan,Premium,Fashion,Running Shoes
+O5063,2025-11-03,C1053,P108,3,0.1,Delivered,Mobile App,eSewa,6500.0,17550.0,2025.0,November,19500.0,17550.0,Customer_053,Chitwan,VIP,Fashion,Running Shoes
+O5064,2025-03-21,C1021,P109,3,0.1,Delivered,Marketplace,Card,1200.0,3240.0,2025.0,March,3600.0,3240.0,Customer_021,Chitwan,Premium,Fashion,T-Shirt
+O5065,2025-12-13,C1075,P102,3,0.05,Delivered,Website,Khalti,42000.0,119700.0,2025.0,December,126000.0,119700.0,Customer_075,Kathmandu,Regular,Electronics,Smartphone
+O5066,2025-08-03,C1156,P109,1,0.1,Cancelled,Mobile App,Khalti,1200.0,1080.0,2025.0,August,1200.0,1080.0,Customer_156,Biratnagar,Regular,Fashion,T-Shirt
+O5067,2025-08-08,C1030,P103,4,0.0,Processing,Website,Card,3500.0,14000.0,2025.0,August,14000.0,14000.0,Customer_030,Biratnagar,Regular,Electronics,Headphones
+O5068,2025-04-26,C1001,P107,4,0.1,Delivered,Website,eSewa,900.0,3240.0,2025.0,April,3600.0,3240.0,Customer_001,Chitwan,Premium,Accessories,Water Bottle
+O5069,2025-12-02,C1020,P109,4,0.0,Delivered,Mobile App,eSewa,1200.0,4800.0,2025.0,December,4800.0,4800.0,Customer_020,Biratnagar,Regular,Fashion,T-Shirt
+O5070,2025-01-14,C1092,P108,4,0.0,Returned,Website,eSewa,6500.0,26000.0,2025.0,January,26000.0,26000.0,Customer_092,Biratnagar,Regular,Fashion,Running Shoes
+O5071,2025-04-20,C1050,P104,4,0.0,Processing,Website,Khalti,12500.0,50000.0,2025.0,April,50000.0,50000.0,Customer_050,Kathmandu,Regular,Furniture,Office Chair
+O5072,2025-06-02,C1089,P105,3,0.0,Delivered,Mobile App,eSewa,18000.0,54000.0,2025.0,June,54000.0,54000.0,Customer_089,Kathmandu,Regular,Furniture,Desk
+O5073,2025-06-24,C1006,P106,1,0.0,Returned,Mobile App,Cash on Delivery,2800.0,2800.0,2025.0,June,2800.0,2800.0,Customer_006,Dharan,Premium,Accessories,Backpack
+O5074,2025-06-23,C1060,P101,2,0.05,Returned,Mobile App,eSewa,65000.0,123500.0,2025.0,June,130000.0,123500.0,Customer_060,Kathmandu,Regular,Electronics,Laptop
+O5075,2025-02-23,C1074,P109,1,1.25,Cancelled,Website,Cash on Delivery,1200.0,1200.0,2025.0,February,1200.0,-300.0,Customer_074,Kathmandu,Regular,Fashion,T-Shirt
+O5076,2025-03-24,C1078,P102,1,0.0,Delivered,Website,eSewa,42000.0,42000.0,2025.0,March,42000.0,42000.0,Customer_078,Biratnagar,Regular,Electronics,Smartphone
+O5077,2025-02-04,C1100,P106,4,0.05,Delivered,Website,Khalti,2800.0,10640.0,2025.0,February,11200.0,10640.0,Customer_100,Dharan,Premium,Accessories,Backpack
+O5078,2025-07-28,C1141,P108,4,0.0,Delivered,Mobile App,Khalti,6500.0,26000.0,2025.0,July,26000.0,26000.0,Customer_141,Lalitpur,VIP,Fashion,Running Shoes
+O5079,2025-05-09,C1085,P101,3,0.1,Delivered,Marketplace,Cash on Delivery,65000.0,175500.0,2025.0,May,195000.0,175500.0,Customer_085,Kathmandu,VIP,Electronics,Laptop
+O5080,2025-07-26,C1152,P112,3,0.15,Delivered,Website,Khalti,9500.0,24225.0,2025.0,July,28500.0,24225.0,Customer_152,Butwal,Regular,Furniture,Bookshelf
+O5081,2025-08-04,C1096,P105,1,0.05,Delivered,Mobile App,Khalti,18000.0,17100.0,2025.0,August,18000.0,17100.0,Customer_096,Biratnagar,Regular,Furniture,Desk
+O5082,2025-09-14,C1047,P101,1,0.15,Delivered,Website,Card,65000.0,55250.0,2025.0,September,65000.0,55250.0,Customer_047,Pokhara,Regular,Electronics,Laptop
+O5083,2025-07-19,C1042,P108,4,0.0,Delivered,Website,Cash on Delivery,6500.0,26000.0,2025.0,July,26000.0,26000.0,Customer_042,Butwal,Regular,Fashion,Running Shoes
+O5084,2025-08-25,C1059,P107,2,0.0,Cancelled,Website,eSewa,900.0,1800.0,2025.0,August,1800.0,1800.0,Customer_059,Kathmandu,Regular,Accessories,Water Bottle
+O5085,2025-08-03,C1108,P108,3,0.1,Delivered,Website,Card,6500.0,17550.0,2025.0,August,19500.0,17550.0,Customer_108,Kathmandu,Regular,Fashion,Running Shoes
+O5086,2025-08-27,C1044,P110,2,0.1,Delivered,Mobile App,Khalti,8500.0,15300.0,2025.0,August,17000.0,15300.0,Customer_044,Pokhara,VIP,Accessories,Watch
+O5087,2025-08-14,C1165,P106,1,0.15,Cancelled,Marketplace,eSewa,2800.0,2380.0,2025.0,August,2800.0,2380.0,Customer_165,Bhaktapur,Premium,Accessories,Backpack
+O5088,2025-04-26,C1087,P110,4,0.0,Returned,Website,Khalti,8500.0,34000.0,2025.0,April,34000.0,34000.0,Customer_087,Biratnagar,Regular,Accessories,Watch
+O5089,2025-03-31,C1156,P105,4,0.1,Processing,Mobile App,eSewa,18000.0,64800.0,2025.0,March,72000.0,64800.0,Customer_156,Biratnagar,Regular,Furniture,Desk
+O5090,2025-10-15,C1123,P107,3,0.05,Returned,Mobile App,eSewa,900.0,2565.0,2025.0,October,2700.0,2565.0,Customer_123,Kathmandu,Regular,Accessories,Water Bottle
+O5091,2025-05-06,C1061,P102,2,0.0,Returned,Marketplace,Cash on Delivery,42000.0,84000.0,2025.0,May,84000.0,84000.0,Customer_061,Biratnagar,Premium,Electronics,Smartphone
+O5092,2025-07-20,C1042,P108,3,0.0,Delivered,Mobile App,eSewa,6500.0,19500.0,2025.0,July,19500.0,19500.0,Customer_042,Butwal,Regular,Fashion,Running Shoes
+O5093,2025-03-13,C1134,P104,4,0.2,Delivered,Website,Cash on Delivery,12500.0,40000.0,2025.0,March,50000.0,40000.0,Customer_134,Pokhara,Regular,Furniture,Office Chair
+O5094,2025-06-07,C1060,P109,3,0.0,Delivered,Mobile App,Card,1200.0,3600.0,2025.0,June,3600.0,3600.0,Customer_060,Kathmandu,Regular,Fashion,T-Shirt
+O5095,2025-07-13,C1045,P110,2,0.15,Delivered,Website,Cash on Delivery,8500.0,14450.0,2025.0,July,17000.0,14450.0,Customer_045,Butwal,Regular,Accessories,Watch
+O5096,2025-08-17,C1168,P111,2,0.1,Processing,Marketplace,Cash on Delivery,28000.0,50400.0,2025.0,August,56000.0,50400.0,Customer_168,Chitwan,Regular,Electronics,Tablet
+O5097,2025-07-12,C1087,P112,3,0.1,Delivered,Website,Cash on Delivery,9500.0,25650.0,2025.0,July,28500.0,25650.0,Customer_087,Biratnagar,Regular,Furniture,Bookshelf
+O5098,2025-05-12,C1009,P102,2,0.1,Delivered,Mobile App,Card,42000.0,75600.0,2025.0,May,84000.0,75600.0,Customer_009,Kathmandu,Premium,Electronics,Smartphone
+O5099,2025-12-18,C1090,P102,3,0.15,Delivered,Website,Khalti,42000.0,107100.0,2025.0,December,126000.0,107100.0,Customer_090,Lalitpur,Regular,Electronics,Smartphone
+O5100,2025-07-07,C1083,P112,1,0.0,Delivered,Website,eSewa,9500.0,9500.0,2025.0,July,9500.0,9500.0,Customer_083,Chitwan,Regular,Furniture,Bookshelf
+O5101,2025-10-23,C1156,P105,1,0.0,Delivered,Marketplace,Khalti,18000.0,18000.0,2025.0,October,18000.0,18000.0,Customer_156,Biratnagar,Regular,Furniture,Desk
+O5102,2025-09-26,C1129,P101,4,0.1,Delivered,Mobile App,Khalti,65000.0,234000.0,2025.0,September,260000.0,234000.0,Customer_129,Kathmandu,Regular,Electronics,Laptop
+O5103,2025-07-23,C1035,P104,2,0.05,Processing,Mobile App,eSewa,12500.0,23750.0,2025.0,July,25000.0,23750.0,Customer_035,Lalitpur,Premium,Furniture,Office Chair
+O5104,2025-11-20,C1028,P111,2,0.0,Delivered,Marketplace,Cash on Delivery,28000.0,56000.0,2025.0,November,56000.0,56000.0,Customer_028,Kathmandu,Premium,Electronics,Tablet
+O5105,2025-02-16,C1109,P105,3,0.0,Cancelled,Marketplace,eSewa,18000.0,54000.0,2025.0,February,54000.0,54000.0,Customer_109,Kathmandu,Regular,Furniture,Desk
+O5106,2025-12-03,C1009,P101,2,0.0,Delivered,Website,Card,65000.0,130000.0,2025.0,December,130000.0,130000.0,Customer_009,Kathmandu,Premium,Electronics,Laptop
+O5107,2025-11-07,C1058,P109,4,0.0,Delivered,Mobile App,eSewa,1200.0,4800.0,2025.0,November,4800.0,4800.0,Customer_058,Bhaktapur,Premium,Fashion,T-Shirt
+O5108,2025-07-03,C1025,P103,1,0.0,Delivered,Mobile App,eSewa,3500.0,3500.0,2025.0,July,3500.0,3500.0,Customer_025,Chitwan,Regular,Electronics,Headphones
+O5109,2025-09-25,C1004,P105,4,0.15,Cancelled,Mobile App,eSewa,18000.0,61200.0,2025.0,September,72000.0,61200.0,Customer_004,Biratnagar,Regular,Furniture,Desk
+O5110,2025-07-09,C1166,P101,1,0.0,Delivered,Website,eSewa,65000.0,65000.0,2025.0,July,65000.0,65000.0,Customer_166,Pokhara,Premium,Electronics,Laptop
+O5111,2025-04-09,C1017,P108,2,0.2,Returned,Website,eSewa,6500.0,10400.0,2025.0,April,13000.0,10400.0,Customer_017,Bhaktapur,Regular,Fashion,Running Shoes
+O5112,2025-10-19,C1002,P106,3,0.2,Delivered,Marketplace,eSewa,2800.0,6720.0,2025.0,October,8400.0,6720.0,Customer_002,Lalitpur,Premium,Accessories,Backpack
+O5113,2025-03-31,C1168,P111,4,0.0,Delivered,Marketplace,eSewa,28000.0,112000.0,2025.0,March,112000.0,112000.0,Customer_168,Chitwan,Regular,Electronics,Tablet
+O5114,2025-04-25,C1034,P105,1,0.1,Cancelled,Marketplace,eSewa,18000.0,16200.0,2025.0,April,18000.0,16200.0,Customer_034,Pokhara,Premium,Furniture,Desk
+O5115,2025-07-09,C1147,P103,3,0.1,Delivered,Marketplace,Khalti,3500.0,9450.0,2025.0,July,10500.0,9450.0,Customer_147,Pokhara,Premium,Electronics,Headphones
+O5116,2025-11-02,C1006,P102,1,0.1,Delivered,Mobile App,Khalti,42000.0,37800.0,2025.0,November,42000.0,37800.0,Customer_006,Dharan,Premium,Electronics,Smartphone
+O5117,2025-05-21,C1028,P103,1,0.0,Processing,Mobile App,Khalti,3500.0,3500.0,2025.0,May,3500.0,3500.0,Customer_028,Kathmandu,Premium,Electronics,Headphones
+O5118,2025-06-30,C1020,P106,4,0.0,Delivered,Mobile App,Khalti,2800.0,11200.0,2025.0,June,11200.0,11200.0,Customer_020,Biratnagar,Regular,Accessories,Backpack
+O5119,2025-01-16,C1128,P102,3,0.0,Delivered,Mobile App,eSewa,42000.0,126000.0,2025.0,January,126000.0,126000.0,Customer_128,Kathmandu,Premium,Electronics,Smartphone
+O5120,2025-02-12,C1112,P105,2,0.1,Delivered,Mobile App,eSewa,18000.0,29160.0,2025.0,February,36000.0,32400.0,Customer_112,Kathmandu,Regular,Furniture,Desk
+O5121,2025-01-21,C1086,P111,3,0.2,Delivered,Website,eSewa,28000.0,67200.0,2025.0,January,84000.0,67200.0,Customer_086,Kathmandu,Regular,Electronics,Tablet
+O5122,2025-01-27,C1044,P110,2,0.1,Cancelled,Mobile App,Cash on Delivery,8500.0,15300.0,2025.0,January,17000.0,15300.0,Customer_044,Pokhara,VIP,Accessories,Watch
+O5123,2025-11-14,C1016,P108,2,0.1,Cancelled,Website,Card,6500.0,11700.0,2025.0,November,13000.0,11700.0,Customer_016,Kathmandu,Regular,Fashion,Running Shoes
+O5124,2025-11-04,C1103,P111,2,0.2,Delivered,Website,Card,28000.0,44800.0,2025.0,November,56000.0,44800.0,Customer_103,Kathmandu,Regular,Electronics,Tablet
+O5125,2025-10-27,C1042,P110,2,0.1,Cancelled,Mobile App,Khalti,8500.0,15300.0,2025.0,October,17000.0,15300.0,Customer_042,Butwal,Regular,Accessories,Watch
+O5126,2025-01-21,C1107,P108,4,0.0,Delivered,Website,Khalti,6500.0,26000.0,2025.0,January,26000.0,26000.0,Customer_107,Lalitpur,Regular,Fashion,Running Shoes
+O5127,2025-01-29,C1124,P111,2,0.15,Delivered,Website,eSewa,28000.0,47600.0,2025.0,January,56000.0,47600.0,Customer_124,Pokhara,Regular,Electronics,Tablet
+O5128,2025-04-13,C1153,P102,2,0.05,Delivered,Marketplace,Cash on Delivery,42000.0,79800.0,2025.0,April,84000.0,79800.0,Customer_153,Kathmandu,Premium,Electronics,Smartphone
+O5129,2025-07-26,C1089,P110,3,0.0,Processing,Marketplace,Cash on Delivery,8500.0,25500.0,2025.0,July,25500.0,25500.0,Customer_089,Kathmandu,Regular,Accessories,Watch
+O5130,2025-05-02,C1001,P104,4,0.05,Delivered,Website,Cash on Delivery,12500.0,47500.0,2025.0,May,50000.0,47500.0,Customer_001,Chitwan,Premium,Furniture,Office Chair
+O5131,2025-06-27,C1051,P109,2,0.15,Delivered,Website,Card,1200.0,2040.0,2025.0,June,2400.0,2040.0,Customer_051,Kathmandu,Regular,Fashion,T-Shirt
+O5132,2025-03-05,C1154,P111,4,0.0,Delivered,Website,Khalti,28000.0,112000.0,2025.0,March,112000.0,112000.0,Customer_154,Bhaktapur,Premium,Electronics,Tablet
+O5133,2025-09-24,C1096,P106,2,0.05,Cancelled,Mobile App,Cash on Delivery,2800.0,5320.0,2025.0,September,5600.0,5320.0,Customer_096,Biratnagar,Regular,Accessories,Backpack
+O5134,2025-04-25,C1112,P102,3,0.0,Delivered,Marketplace,Cash on Delivery,42000.0,126000.0,2025.0,April,126000.0,126000.0,Customer_112,Kathmandu,Regular,Electronics,Smartphone
+O5135,2025-01-25,C1083,P105,4,0.0,Delivered,Website,eSewa,18000.0,72000.0,2025.0,January,72000.0,72000.0,Customer_083,Chitwan,Regular,Furniture,Desk
+O5136,2025-09-29,C1030,P105,2,0.0,Delivered,Mobile App,Card,18000.0,36000.0,2025.0,September,36000.0,36000.0,Customer_030,Biratnagar,Regular,Furniture,Desk
+O5137,2025-11-26,C1162,P112,1,0.1,Delivered,Website,eSewa,9500.0,8550.0,2025.0,November,9500.0,8550.0,Customer_162,Butwal,VIP,Furniture,Bookshelf
+O5138,2025-01-06,C1140,P112,3,0.15,Delivered,Website,Card,9500.0,24225.0,2025.0,January,28500.0,24225.0,Customer_140,Kathmandu,VIP,Furniture,Bookshelf
+O5139,2025-06-09,C1180,P107,1,0.0,Delivered,Marketplace,Cash on Delivery,900.0,900.0,2025.0,June,900.0,900.0,Customer_180,Chitwan,Regular,Accessories,Water Bottle
+O5140,2025-10-29,C1154,P112,2,0.0,Delivered,Website,eSewa,9500.0,19000.0,2025.0,October,19000.0,19000.0,Customer_154,Bhaktapur,Premium,Furniture,Bookshelf
+O5141,2025-09-15,C1053,P106,4,0.0,Delivered,Website,Cash on Delivery,2800.0,11200.0,2025.0,September,11200.0,11200.0,Customer_053,Chitwan,VIP,Accessories,Backpack
+O5142,2025-11-09,C1046,P105,2,0.0,Returned,Mobile App,eSewa,18000.0,36000.0,2025.0,November,36000.0,36000.0,Customer_046,Chitwan,VIP,Furniture,Desk
+O5143,2025-06-01,C1045,P111,3,0.1,Delivered,Mobile App,Cash on Delivery,28000.0,75600.0,2025.0,June,84000.0,75600.0,Customer_045,Butwal,Regular,Electronics,Tablet
+O5144,2025-05-16,C1166,P109,3,0.1,Delivered,Marketplace,Cash on Delivery,1200.0,3240.0,2025.0,May,3600.0,3240.0,Customer_166,Pokhara,Premium,Fashion,T-Shirt
+O5145,2025-09-16,C1101,P107,1,0.1,Processing,Marketplace,Cash on Delivery,900.0,810.0,2025.0,September,900.0,810.0,Customer_101,Butwal,Regular,Accessories,Water Bottle
+O5146,2025-02-26,C1082,P106,2,0.05,Delivered,Website,Card,2800.0,5320.0,2025.0,February,5600.0,5320.0,Customer_082,Pokhara,Premium,Accessories,Backpack
+O5147,2025-03-29,C1175,P109,3,0.1,Delivered,Website,eSewa,1200.0,3240.0,2025.0,March,3600.0,3240.0,Customer_175,Kathmandu,Regular,Fashion,T-Shirt
+O5148,2025-08-08,C1109,P110,1,0.0,Processing,Mobile App,eSewa,8500.0,8500.0,2025.0,August,8500.0,8500.0,Customer_109,Kathmandu,Regular,Accessories,Watch
+O5149,2025-09-01,C1164,P106,2,0.0,Delivered,Website,Khalti,2800.0,5600.0,2025.0,September,5600.0,5600.0,Customer_164,Kathmandu,Regular,Accessories,Backpack
+O5150,2025-02-13,C1178,P101,2,0.15,Delivered,Marketplace,eSewa,65000.0,110500.0,2025.0,February,130000.0,110500.0,Customer_178,Dharan,Premium,Electronics,Laptop
+O5151,2025-07-05,C1015,P102,4,0.1,Delivered,Mobile App,Khalti,42000.0,151200.0,2025.0,July,168000.0,151200.0,Customer_015,Lalitpur,Regular,Electronics,Smartphone
+O5152,2025-05-14,C1066,P102,1,0.15,Delivered,Mobile App,eSewa,42000.0,35700.0,2025.0,May,42000.0,35700.0,Customer_066,Bhaktapur,Premium,Electronics,Smartphone
+O5153,2025-07-03,C1133,P106,4,0.15,Delivered,Marketplace,Khalti,2800.0,9520.0,2025.0,July,11200.0,9520.0,Customer_133,Bhaktapur,Regular,Accessories,Backpack
+O5154,2025-12-16,C1147,P108,2,0.1,Delivered,Website,Khalti,6500.0,11700.0,2025.0,December,13000.0,11700.0,Customer_147,Pokhara,Premium,Fashion,Running Shoes
+O5155,2025-01-28,C1027,P110,3,0.15,Delivered,Mobile App,Card,8500.0,21675.0,2025.0,January,25500.0,21675.0,Customer_027,Lalitpur,Regular,Accessories,Watch
+O5156,2025-12-30,C1058,P103,3,0.05,Delivered,Mobile App,eSewa,3500.0,9975.0,2025.0,December,10500.0,9975.0,Customer_058,Bhaktapur,Premium,Electronics,Headphones
+O5157,2025-06-14,C1099,P110,2,0.0,Delivered,Mobile App,Card,8500.0,17000.0,2025.0,June,17000.0,17000.0,Customer_099,Kathmandu,Premium,Accessories,Watch
+O5158,2025-10-09,C1144,P108,4,0.0,Cancelled,Mobile App,Khalti,6500.0,26000.0,2025.0,October,26000.0,26000.0,Customer_144,Bhaktapur,Regular,Fashion,Running Shoes
+O5159,2025-06-04,C1021,P101,1,0.0,Returned,Mobile App,Khalti,65000.0,65000.0,2025.0,June,65000.0,65000.0,Customer_021,Chitwan,Premium,Electronics,Laptop
+O5160,2025-04-24,C1109,P105,1,0.0,Cancelled,Marketplace,Khalti,18000.0,18000.0,2025.0,April,18000.0,18000.0,Customer_109,Kathmandu,Regular,Furniture,Desk
+O5161,2025-10-09,C1054,P104,4,0.05,Delivered,Marketplace,Khalti,12500.0,47500.0,2025.0,October,50000.0,47500.0,Customer_054,Biratnagar,Regular,Furniture,Office Chair
+O5162,2025-09-08,C1039,P111,3,0.1,Delivered,Mobile App,eSewa,28000.0,75600.0,2025.0,September,84000.0,75600.0,Customer_039,Kathmandu,VIP,Electronics,Tablet
+O5163,2025-02-22,C1093,P112,4,0.1,Delivered,Website,Khalti,9500.0,34200.0,2025.0,February,38000.0,34200.0,Customer_093,Lalitpur,Regular,Furniture,Bookshelf
+O5164,2025-09-15,C1075,P110,2,0.1,Delivered,Mobile App,eSewa,8500.0,15300.0,2025.0,September,17000.0,15300.0,Customer_075,Kathmandu,Regular,Accessories,Watch
+O5165,2025-10-02,C1115,P107,1,0.0,Processing,Marketplace,Khalti,900.0,900.0,2025.0,October,900.0,900.0,Customer_115,Kathmandu,Premium,Accessories,Water Bottle
+O5166,2025-05-22,C1058,P106,1,0.1,Delivered,Website,Khalti,2800.0,2520.0,2025.0,May,2800.0,2520.0,Customer_058,Bhaktapur,Premium,Accessories,Backpack
+O5167,2025-12-04,C1149,P104,2,0.05,Delivered,Mobile App,Khalti,12500.0,23750.0,2025.0,December,25000.0,23750.0,Customer_149,Lalitpur,Premium,Furniture,Office Chair
+O5168,2025-08-22,C1015,P110,1,0.0,Returned,Mobile App,Cash on Delivery,8500.0,8500.0,2025.0,August,8500.0,8500.0,Customer_015,Lalitpur,Regular,Accessories,Watch
+O5169,2025-05-02,C1156,P102,4,0.0,Delivered,Website,eSewa,42000.0,168000.0,2025.0,May,168000.0,168000.0,Customer_156,Biratnagar,Regular,Electronics,Smartphone
+O5170,2025-01-04,C1006,P104,1,0.0,Delivered,Mobile App,Card,12500.0,12500.0,2025.0,January,12500.0,12500.0,Customer_006,Dharan,Premium,Furniture,Office Chair
+O5171,2025-09-04,C1133,P102,4,0.0,Delivered,Website,Cash on Delivery,42000.0,168000.0,2025.0,September,168000.0,168000.0,Customer_133,Bhaktapur,Regular,Electronics,Smartphone
+O5172,2025-03-18,C1063,P106,1,0.15,Delivered,Mobile App,Card,2800.0,2380.0,2025.0,March,2800.0,2380.0,Customer_063,Bhaktapur,Regular,Accessories,Backpack
+O5173,2025-10-04,C1070,P104,1,0.1,Cancelled,Marketplace,Cash on Delivery,12500.0,11250.0,2025.0,October,12500.0,11250.0,Customer_070,Lalitpur,Regular,Furniture,Office Chair
+O5174,2025-07-11,C1004,P103,2,0.1,Delivered,Marketplace,eSewa,3500.0,6300.0,2025.0,July,7000.0,6300.0,Customer_004,Biratnagar,Regular,Electronics,Headphones
+O5175,2025-06-20,C1127,P105,1,0.0,Returned,Website,Khalti,18000.0,18000.0,2025.0,June,18000.0,18000.0,Customer_127,Pokhara,Regular,Furniture,Desk
+O5176,2025-03-01,C1030,P111,2,0.15,Returned,Website,eSewa,28000.0,47600.0,2025.0,March,56000.0,47600.0,Customer_030,Biratnagar,Regular,Electronics,Tablet
+O5177,2025-09-17,C1119,P107,2,0.1,Returned,Mobile App,Cash on Delivery,900.0,1620.0,2025.0,September,1800.0,1620.0,Customer_119,Lalitpur,Premium,Accessories,Water Bottle
+O5178,2025-03-02,C1131,P110,3,0.0,Delivered,Marketplace,Cash on Delivery,8500.0,25500.0,2025.0,March,25500.0,25500.0,Customer_131,Kathmandu,Regular,Accessories,Watch
+O5179,2025-06-02,C1153,P111,3,0.1,Delivered,Mobile App,eSewa,28000.0,75600.0,2025.0,June,84000.0,75600.0,Customer_153,Kathmandu,Premium,Electronics,Tablet
+O5180,2025-11-02,C1128,P111,1,0.05,Returned,Marketplace,Card,28000.0,26600.0,2025.0,November,28000.0,26600.0,Customer_128,Kathmandu,Premium,Electronics,Tablet
+O5181,2025-12-02,C1055,P105,1,0.05,Delivered,Website,eSewa,18000.0,17100.0,2025.0,December,18000.0,17100.0,Customer_055,Biratnagar,VIP,Furniture,Desk
+O5182,2025-12-28,C1133,P111,1,0.0,Delivered,Marketplace,Khalti,28000.0,28000.0,2025.0,December,28000.0,28000.0,Customer_133,Bhaktapur,Regular,Electronics,Tablet
+O5183,2025-12-16,C1149,P111,1,0.05,Delivered,Website,Cash on Delivery,28000.0,26600.0,2025.0,December,28000.0,26600.0,Customer_149,Lalitpur,Premium,Electronics,Tablet
+O5184,2025-07-22,C1058,P112,1,0.0,Delivered,Website,eSewa,9500.0,9500.0,2025.0,July,9500.0,9500.0,Customer_058,Bhaktapur,Premium,Furniture,Bookshelf
+O5185,2025-03-15,C1023,P105,2,0.0,Cancelled,Mobile App,Cash on Delivery,18000.0,36000.0,2025.0,March,36000.0,36000.0,Customer_023,Dharan,Regular,Furniture,Desk
+O5186,2025-11-03,C1161,P103,3,0.0,Processing,Website,Cash on Delivery,3500.0,10500.0,2025.0,November,10500.0,10500.0,Customer_161,Kathmandu,Regular,Electronics,Headphones
+O5187,2025-10-20,C1027,P108,2,0.2,Delivered,Website,eSewa,6500.0,10400.0,2025.0,October,13000.0,10400.0,Customer_027,Lalitpur,Regular,Fashion,Running Shoes
+O5188,2025-12-28,C1107,P112,2,0.0,Delivered,Website,Khalti,9500.0,19000.0,2025.0,December,19000.0,19000.0,Customer_107,Lalitpur,Regular,Furniture,Bookshelf
+O5189,2025-08-26,C1043,P111,2,0.05,Returned,Mobile App,eSewa,28000.0,53200.0,2025.0,August,56000.0,53200.0,Customer_043,Biratnagar,Premium,Electronics,Tablet
+O5190,2025-02-21,C1023,P107,3,0.0,Delivered,Mobile App,Cash on Delivery,900.0,2700.0,2025.0,February,2700.0,2700.0,Customer_023,Dharan,Regular,Accessories,Water Bottle
+O5191,2025-07-03,C1140,P102,2,0.15,Delivered,Website,eSewa,42000.0,71400.0,2025.0,July,84000.0,71400.0,Customer_140,Kathmandu,VIP,Electronics,Smartphone
+O5192,2025-06-13,C1026,P106,1,0.1,Cancelled,Mobile App,Card,2800.0,2520.0,2025.0,June,2800.0,2520.0,Customer_026,Kathmandu,Regular,Accessories,Backpack
+O5193,2025-11-04,C1121,P109,2,0.15,Delivered,Marketplace,Card,1200.0,2040.0,2025.0,November,2400.0,2040.0,Customer_121,Bhaktapur,Premium,Fashion,T-Shirt
+O5194,2025-05-24,C1125,P107,1,0.0,Delivered,Website,eSewa,900.0,900.0,2025.0,May,900.0,900.0,Customer_125,Kathmandu,Premium,Accessories,Water Bottle
+O5195,2025-04-30,C1011,P105,2,0.0,Delivered,Website,Khalti,18000.0,36000.0,2025.0,April,36000.0,36000.0,Customer_011,Pokhara,VIP,Furniture,Desk
+O5196,2025-01-30,C1032,P105,4,0.1,Delivered,Marketplace,Cash on Delivery,18000.0,64800.0,2025.0,January,72000.0,64800.0,Customer_032,Dharan,Regular,Furniture,Desk
+O5197,2025-11-01,C1143,P101,2,0.0,Delivered,Marketplace,Cash on Delivery,65000.0,130000.0,2025.0,November,130000.0,130000.0,Customer_143,Dharan,Regular,Electronics,Laptop
+O5198,2025-10-03,C1092,P104,1,0.15,Delivered,Mobile App,Khalti,12500.0,10625.0,2025.0,October,12500.0,10625.0,Customer_092,Biratnagar,Regular,Furniture,Office Chair
+O5199,2025-01-16,C1022,P109,3,0.15,Delivered,Marketplace,eSewa,1200.0,3060.0,2025.0,January,3600.0,3060.0,Customer_022,Pokhara,VIP,Fashion,T-Shirt
+O5200,2025-06-08,C1179,P103,1,0.05,Delivered,Website,eSewa,3500.0,3325.0,2025.0,June,3500.0,3325.0,Customer_179,Butwal,Regular,Electronics,Headphones
+O5201,2025-06-25,C1048,P112,1,0.2,Cancelled,Website,Card,9500.0,7600.0,2025.0,June,9500.0,7600.0,Customer_048,Unavailable,Regular,Furniture,Bookshelf
+O5202,2025-06-21,C1001,P101,1,0.1,Returned,Mobile App,Khalti,65000.0,58500.0,2025.0,June,65000.0,58500.0,Customer_001,Chitwan,Premium,Electronics,Laptop
+O5203,2025-12-02,C1167,P108,4,0.0,Delivered,Website,Card,6500.0,26000.0,2025.0,December,26000.0,26000.0,Customer_167,Chitwan,VIP,Fashion,Running Shoes
+O5204,2025-02-24,C1003,P106,4,0.05,Delivered,Mobile App,Khalti,2800.0,10640.0,2025.0,February,11200.0,10640.0,Customer_003,Butwal,Regular,Accessories,Backpack
+O5205,2025-04-22,C1100,P110,3,0.0,Delivered,Mobile App,Card,8500.0,25500.0,2025.0,April,25500.0,25500.0,Customer_100,Dharan,Premium,Accessories,Watch
+O5206,2025-03-08,C1179,P111,3,0.15,Delivered,Mobile App,eSewa,28000.0,71400.0,2025.0,March,84000.0,71400.0,Customer_179,Butwal,Regular,Electronics,Tablet
+O5207,2025-03-31,C1105,P107,3,0.0,Delivered,Mobile App,eSewa,900.0,2700.0,2025.0,March,2700.0,2700.0,Customer_105,Chitwan,Regular,Accessories,Water Bottle
+O5208,2025-11-28,C1106,P108,3,0.0,Cancelled,Website,Card,6500.0,19500.0,2025.0,November,19500.0,19500.0,Customer_106,Biratnagar,Regular,Fashion,Running Shoes
+O5209,2025-12-10,C1070,P109,3,0.1,Processing,Website,Card,1200.0,3240.0,2025.0,December,3600.0,3240.0,Customer_070,Lalitpur,Regular,Fashion,T-Shirt
+O5210,,C1023,P107,4,0.0,Delivered,Website,eSewa,900.0,3600.0,,,3600.0,3600.0,Customer_023,Dharan,Regular,Accessories,Water Bottle
+O5211,2025-08-19,C1104,P103,3,0.0,Returned,Mobile App,Khalti,3500.0,10500.0,2025.0,August,10500.0,10500.0,Customer_104,Dharan,Regular,Electronics,Headphones
+O5212,2025-03-26,C1162,P106,1,0.1,Processing,Website,Khalti,2800.0,2520.0,2025.0,March,2800.0,2520.0,Customer_162,Butwal,VIP,Accessories,Backpack
+O5213,2025-03-12,C1017,P103,2,0.0,Delivered,Website,Khalti,3500.0,7000.0,2025.0,March,7000.0,7000.0,Customer_017,Bhaktapur,Regular,Electronics,Headphones
+O5214,2025-04-17,C1159,P106,4,0.05,Delivered,Website,eSewa,2800.0,10640.0,2025.0,April,11200.0,10640.0,Customer_159,Biratnagar,Regular,Accessories,Backpack
+O5215,2025-03-12,C1075,P108,2,0.0,Delivered,Website,Card,6500.0,13000.0,2025.0,March,13000.0,13000.0,Customer_075,Kathmandu,Regular,Fashion,Running Shoes
+O5216,2025-06-28,C1097,P103,1,0.0,Processing,Marketplace,eSewa,3500.0,3500.0,2025.0,June,3500.0,3500.0,Customer_097,Pokhara,Regular,Electronics,Headphones
+O5217,2025-12-30,C1030,P103,4,0.0,Delivered,Website,Cash on Delivery,3500.0,14000.0,2025.0,December,14000.0,14000.0,Customer_030,Biratnagar,Regular,Electronics,Headphones
+O5218,2025-08-03,C1112,P110,3,0.1,Delivered,Marketplace,eSewa,8500.0,22950.0,2025.0,August,25500.0,22950.0,Customer_112,Kathmandu,Regular,Accessories,Watch
+O5219,2025-09-21,C1033,P105,3,0.2,Returned,Website,eSewa,18000.0,43200.0,2025.0,September,54000.0,43200.0,Customer_033,Pokhara,Regular,Furniture,Desk
+O5220,2025-06-30,C1050,P103,2,0.0,Delivered,Mobile App,Cash on Delivery,3500.0,7000.0,2025.0,June,7000.0,7000.0,Customer_050,Kathmandu,Regular,Electronics,Headphones
+O5221,2025-01-06,C1130,P109,1,0.2,Cancelled,Mobile App,Khalti,1200.0,960.0,2025.0,January,1200.0,960.0,Customer_130,Bhaktapur,Regular,Fashion,T-Shirt
+O5222,2025-01-31,C1010,P109,2,0.1,Delivered,Website,Cash on Delivery,1200.0,2160.0,2025.0,January,2400.0,2160.0,Customer_010,Lalitpur,Regular,Fashion,T-Shirt
+O5223,2025-04-09,C1081,P110,2,0.1,Processing,Marketplace,eSewa,8500.0,15300.0,2025.0,April,17000.0,15300.0,Customer_081,Biratnagar,Regular,Accessories,Watch
+O5224,2025-03-30,C1108,P110,4,0.1,Returned,Marketplace,Card,8500.0,30600.0,2025.0,March,34000.0,30600.0,Customer_108,Kathmandu,Regular,Accessories,Watch
+O5225,2025-11-03,C1024,P112,2,0.1,Delivered,Marketplace,Cash on Delivery,9500.0,17100.0,2025.0,November,19000.0,17100.0,Customer_024,Butwal,Regular,Furniture,Bookshelf
+O5226,2025-11-04,C1054,P107,1,0.15,Cancelled,Website,Card,900.0,765.0,2025.0,November,900.0,765.0,Customer_054,Biratnagar,Regular,Accessories,Water Bottle
+O5227,2025-11-08,C1062,P104,2,0.05,Delivered,Website,eSewa,12500.0,23750.0,2025.0,November,25000.0,23750.0,Customer_062,Lalitpur,Premium,Furniture,Office Chair
+O5228,2025-08-21,C1120,P111,4,0.05,Delivered,Mobile App,Khalti,28000.0,106400.0,2025.0,August,112000.0,106400.0,Customer_120,Bhaktapur,Premium,Electronics,Tablet
+O5229,2025-07-23,C1176,P104,2,0.0,Delivered,Website,Khalti,12500.0,25000.0,2025.0,July,25000.0,25000.0,Customer_176,Kathmandu,Regular,Furniture,Office Chair
+O5230,2025-08-25,C1151,P104,2,0.0,Cancelled,Mobile App,Khalti,12500.0,25000.0,2025.0,August,25000.0,25000.0,Customer_151,Chitwan,Premium,Furniture,Office Chair
+O5231,2025-05-29,C1035,P110,3,0.1,Delivered,Mobile App,eSewa,8500.0,22950.0,2025.0,May,25500.0,22950.0,Customer_035,Lalitpur,Premium,Accessories,Watch
+O5232,2025-09-02,C1004,P111,3,0.0,Delivered,Mobile App,eSewa,28000.0,84000.0,2025.0,September,84000.0,84000.0,Customer_004,Biratnagar,Regular,Electronics,Tablet
+O5233,2025-10-17,C1010,P105,2,0.0,Delivered,Marketplace,Khalti,18000.0,36000.0,2025.0,October,36000.0,36000.0,Customer_010,Lalitpur,Regular,Furniture,Desk
+O5234,2025-10-06,C1108,P109,4,0.0,Delivered,Mobile App,eSewa,1200.0,4800.0,2025.0,October,4800.0,4800.0,Customer_108,Kathmandu,Regular,Fashion,T-Shirt
+O5235,2025-08-13,C1029,P112,3,0.0,Delivered,Website,Khalti,9500.0,28500.0,2025.0,August,28500.0,28500.0,Customer_029,Kathmandu,Regular,Furniture,Bookshelf
+O5236,2025-01-22,C1042,P110,1,0.1,Delivered,Website,eSewa,8500.0,7650.0,2025.0,January,8500.0,7650.0,Customer_042,Butwal,Regular,Accessories,Watch
+O5237,2025-09-22,C1153,P101,2,0.1,Delivered,Mobile App,eSewa,65000.0,117000.0,2025.0,September,130000.0,117000.0,Customer_153,Kathmandu,Premium,Electronics,Laptop
+O5238,2025-05-14,C1158,P108,4,0.05,Returned,Mobile App,Cash on Delivery,6500.0,24700.0,2025.0,May,26000.0,24700.0,Customer_158,Biratnagar,Premium,Fashion,Running Shoes
+O5239,2025-09-29,C1152,P103,2,0.0,Delivered,Website,Khalti,3500.0,7000.0,2025.0,September,7000.0,7000.0,Customer_152,Butwal,Regular,Electronics,Headphones
+O5240,2025-07-16,C1046,P111,3,0.05,Delivered,Website,Khalti,28000.0,79800.0,2025.0,July,84000.0,79800.0,Customer_046,Chitwan,VIP,Electronics,Tablet
+O5241,2025-11-18,C1112,P101,3,0.05,Processing,Mobile App,Khalti,65000.0,185250.0,2025.0,November,195000.0,185250.0,Customer_112,Kathmandu,Regular,Electronics,Laptop
+O5242,2025-05-04,C1110,P112,3,0.1,Delivered,Marketplace,Cash on Delivery,9500.0,25650.0,2025.0,May,28500.0,25650.0,Customer_110,Butwal,Regular,Furniture,Bookshelf
+O5243,2025-12-06,C1034,P103,4,0.1,Delivered,Mobile App,Khalti,3500.0,12600.0,2025.0,December,14000.0,12600.0,Customer_034,Pokhara,Premium,Electronics,Headphones
+O5244,2025-11-05,C1100,P106,1,0.05,Delivered,Website,Cash on Delivery,2800.0,2660.0,2025.0,November,2800.0,2660.0,Customer_100,Dharan,Premium,Accessories,Backpack
+O5245,2025-05-01,C1095,P103,3,0.05,Returned,Website,Card,3500.0,9975.0,2025.0,May,10500.0,9975.0,Customer_095,Pokhara,Premium,Electronics,Headphones
+O5246,2025-06-26,C1072,P110,3,0.2,Delivered,Mobile App,Khalti,8500.0,20400.0,2025.0,June,25500.0,20400.0,Customer_072,Pokhara,Premium,Accessories,Watch
+O5247,2025-07-13,C1136,P105,1,0.1,Returned,Website,Card,18000.0,16200.0,2025.0,July,18000.0,16200.0,Customer_136,Kathmandu,Regular,Furniture,Desk
+O5248,2025-10-08,C1122,P109,3,0.05,Delivered,Mobile App,Cash on Delivery,1200.0,3420.0,2025.0,October,3600.0,3420.0,Customer_122,Biratnagar,Regular,Fashion,T-Shirt
+O5249,2025-09-09,C1096,P101,1,0.05,Delivered,Mobile App,eSewa,65000.0,61750.0,2025.0,September,65000.0,61750.0,Customer_096,Biratnagar,Regular,Electronics,Laptop
+O5250,2025-11-07,C1131,P106,2,0.0,Cancelled,Website,Khalti,2800.0,5600.0,2025.0,November,5600.0,5600.0,Customer_131,Kathmandu,Regular,Accessories,Backpack
+O5251,2025-05-16,C1138,P111,2,0.15,Delivered,Website,Cash on Delivery,28000.0,47600.0,2025.0,May,56000.0,47600.0,Customer_138,Lalitpur,Premium,Electronics,Tablet
+O5252,2025-07-04,C1103,P112,1,0.0,Delivered,Website,Card,9500.0,9500.0,2025.0,July,9500.0,9500.0,Customer_103,Kathmandu,Regular,Furniture,Bookshelf
+O5253,2025-06-07,C1049,P103,4,0.0,Delivered,Marketplace,Khalti,3500.0,14000.0,2025.0,June,14000.0,14000.0,Customer_049,Biratnagar,Premium,Electronics,Headphones
+O5254,2025-11-28,C1137,P105,1,0.2,Processing,Mobile App,eSewa,18000.0,14400.0,2025.0,November,18000.0,14400.0,Customer_137,Dharan,Regular,Furniture,Desk
+O5255,2025-04-22,C1130,P105,2,0.1,Delivered,Website,Khalti,18000.0,32400.0,2025.0,April,36000.0,32400.0,Customer_130,Bhaktapur,Regular,Furniture,Desk
+O5256,2025-08-03,C1178,P107,4,0.0,Delivered,Marketplace,eSewa,900.0,3600.0,2025.0,August,3600.0,3600.0,Customer_178,Dharan,Premium,Accessories,Water Bottle
+O5257,2025-02-13,C1027,P107,4,0.0,Delivered,Mobile App,Cash on Delivery,900.0,3600.0,2025.0,February,3600.0,3600.0,Customer_027,Lalitpur,Regular,Accessories,Water Bottle
+O5258,2025-11-07,C1076,P102,1,0.0,Delivered,Mobile App,Khalti,42000.0,42000.0,2025.0,November,42000.0,42000.0,Customer_076,Pokhara,Premium,Electronics,Smartphone
+O5259,2025-05-21,C1167,P110,2,0.1,Delivered,Marketplace,Cash on Delivery,8500.0,15300.0,2025.0,May,17000.0,15300.0,Customer_167,Chitwan,VIP,Accessories,Watch
+O5260,2025-05-05,C1093,P103,3,0.0,Delivered,Website,Card,3500.0,10500.0,2025.0,May,10500.0,10500.0,Customer_093,Lalitpur,Regular,Electronics,Headphones
+O5261,2025-08-01,C1170,P104,4,0.15,Delivered,Website,Cash on Delivery,12500.0,42500.0,2025.0,August,50000.0,42500.0,Customer_170,Dharan,Regular,Furniture,Office Chair
+O5262,2025-07-02,C1003,P111,4,0.15,Delivered,Mobile App,Cash on Delivery,28000.0,95200.0,2025.0,July,112000.0,95200.0,Customer_003,Butwal,Regular,Electronics,Tablet
+O5263,2025-11-06,C1007,P109,3,0.05,Returned,Website,Cash on Delivery,1200.0,3420.0,2025.0,November,3600.0,3420.0,Customer_007,Chitwan,Regular,Fashion,T-Shirt
+O5264,2025-07-13,C1144,P105,1,0.1,Cancelled,Mobile App,Cash on Delivery,18000.0,16200.0,2025.0,July,18000.0,16200.0,Customer_144,Bhaktapur,Regular,Furniture,Desk
+O5265,2025-07-08,C1065,P111,4,0.0,Delivered,Website,Card,28000.0,112000.0,2025.0,July,112000.0,112000.0,Customer_065,Biratnagar,Regular,Electronics,Tablet
+O5266,2025-02-08,C1094,P105,1,0.0,Delivered,Website,eSewa,18000.0,18000.0,2025.0,February,18000.0,18000.0,Customer_094,Pokhara,Regular,Furniture,Desk
+O5267,2025-01-09,C1078,P107,1,0.1,Delivered,Website,Khalti,900.0,810.0,2025.0,January,900.0,810.0,Customer_078,Biratnagar,Regular,Accessories,Water Bottle
+O5268,2025-05-26,C1074,P103,3,0.0,Processing,Mobile App,eSewa,3500.0,10500.0,2025.0,May,10500.0,10500.0,Customer_074,Kathmandu,Regular,Electronics,Headphones
+O5269,2025-12-31,C1170,P103,3,0.0,Returned,Website,Card,3500.0,10500.0,2025.0,December,10500.0,10500.0,Customer_170,Dharan,Regular,Electronics,Headphones
+O5270,2025-12-01,C1017,P106,1,0.0,Processing,Website,Cash on Delivery,2800.0,2800.0,2025.0,December,2800.0,2800.0,Customer_017,Bhaktapur,Regular,Accessories,Backpack
+O5271,2025-08-18,C1139,P107,1,0.0,Delivered,Marketplace,Khalti,900.0,900.0,2025.0,August,900.0,900.0,Customer_139,Chitwan,Regular,Accessories,Water Bottle
+O5272,2025-08-19,C1161,P110,3,0.05,Delivered,Website,eSewa,8500.0,24225.0,2025.0,August,25500.0,24225.0,Customer_161,Kathmandu,Regular,Accessories,Watch
+O5273,2025-05-23,C1119,P105,2,0.1,Delivered,Website,Khalti,18000.0,32400.0,2025.0,May,36000.0,32400.0,Customer_119,Lalitpur,Premium,Furniture,Desk
+O5274,2025-03-06,C1072,P111,3,0.15,Delivered,Website,Cash on Delivery,28000.0,71400.0,2025.0,March,84000.0,71400.0,Customer_072,Pokhara,Premium,Electronics,Tablet
+O5275,2025-01-04,C1029,P108,2,0.1,Delivered,Website,eSewa,6500.0,11700.0,2025.0,January,13000.0,11700.0,Customer_029,Kathmandu,Regular,Fashion,Running Shoes
+O5276,2025-05-04,C1123,P101,3,0.15,Delivered,Website,eSewa,65000.0,165750.0,2025.0,May,195000.0,165750.0,Customer_123,Kathmandu,Regular,Electronics,Laptop
+O5277,2025-04-26,C1085,P109,2,0.05,Processing,Mobile App,Card,1200.0,2280.0,2025.0,April,2400.0,2280.0,Customer_085,Kathmandu,VIP,Fashion,T-Shirt
+O5278,2025-03-11,C1027,P107,2,0.15,Delivered,Website,Cash on Delivery,900.0,1530.0,2025.0,March,1800.0,1530.0,Customer_027,Lalitpur,Regular,Accessories,Water Bottle
+O5279,2025-04-05,C1065,P105,2,0.05,Delivered,Marketplace,eSewa,18000.0,34200.0,2025.0,April,36000.0,34200.0,Customer_065,Biratnagar,Regular,Furniture,Desk
+O5280,2025-01-10,C1174,P106,3,0.0,Cancelled,Marketplace,eSewa,2800.0,8400.0,2025.0,January,8400.0,8400.0,Customer_174,Dharan,Regular,Accessories,Backpack
+O5281,2025-08-10,C1048,P104,3,0.15,Delivered,Website,Card,12500.0,31875.0,2025.0,August,37500.0,31875.0,Customer_048,Unavailable,Regular,Furniture,Office Chair
+O5282,2025-12-05,C1033,P108,3,0.0,Cancelled,Website,Cash on Delivery,6500.0,19500.0,2025.0,December,19500.0,19500.0,Customer_033,Pokhara,Regular,Fashion,Running Shoes
+O5283,2025-09-10,C1123,P107,3,0.0,Delivered,Website,Cash on Delivery,900.0,2700.0,2025.0,September,2700.0,2700.0,Customer_123,Kathmandu,Regular,Accessories,Water Bottle
+O5284,2025-06-13,C1036,P106,1,0.0,Returned,Mobile App,eSewa,2800.0,2800.0,2025.0,June,2800.0,2800.0,Customer_036,Kathmandu,Premium,Accessories,Backpack
+O5285,2025-06-03,C1166,P104,4,0.05,Delivered,Website,eSewa,12500.0,47500.0,2025.0,June,50000.0,47500.0,Customer_166,Pokhara,Premium,Furniture,Office Chair
+O5286,2025-04-23,C1155,P105,3,0.05,Delivered,Marketplace,eSewa,18000.0,51300.0,2025.0,April,54000.0,51300.0,Customer_155,Kathmandu,Regular,Furniture,Desk
+O5287,2025-02-21,C1178,P106,3,0.05,Delivered,Mobile App,Cash on Delivery,2800.0,7980.0,2025.0,February,8400.0,7980.0,Customer_178,Dharan,Premium,Accessories,Backpack
+O5288,2025-08-07,C1165,P106,4,0.15,Delivered,Marketplace,eSewa,2800.0,9520.0,2025.0,August,11200.0,9520.0,Customer_165,Bhaktapur,Premium,Accessories,Backpack
+O5289,2025-07-26,C1044,P104,4,0.0,Delivered,Mobile App,eSewa,12500.0,50000.0,2025.0,July,50000.0,50000.0,Customer_044,Pokhara,VIP,Furniture,Office Chair
+O5290,2025-01-03,C1039,P107,3,0.05,Delivered,Marketplace,Cash on Delivery,900.0,2565.0,2025.0,January,2700.0,2565.0,Customer_039,Kathmandu,VIP,Accessories,Water Bottle
+O5291,2025-06-01,C1062,P103,4,0.0,Delivered,Website,Card,3500.0,14000.0,2025.0,June,14000.0,14000.0,Customer_062,Lalitpur,Premium,Electronics,Headphones
+O5292,2025-04-12,C1085,P107,2,0.15,Cancelled,Website,Cash on Delivery,900.0,1530.0,2025.0,April,1800.0,1530.0,Customer_085,Kathmandu,VIP,Accessories,Water Bottle
+O5293,2025-03-04,C1159,P102,3,0.0,Delivered,Website,Khalti,42000.0,126000.0,2025.0,March,126000.0,126000.0,Customer_159,Biratnagar,Regular,Electronics,Smartphone
+O5294,2025-09-14,C1133,P106,2,0.0,Delivered,Marketplace,Khalti,2800.0,5600.0,2025.0,September,5600.0,5600.0,Customer_133,Bhaktapur,Regular,Accessories,Backpack
+O5295,2025-07-11,C1116,P110,3,0.05,Delivered,Mobile App,Khalti,8500.0,24225.0,2025.0,July,25500.0,24225.0,Customer_116,Butwal,VIP,Accessories,Watch
+O5296,2025-08-20,C1159,P110,1,0.1,Returned,Marketplace,Khalti,8500.0,7650.0,2025.0,August,8500.0,7650.0,Customer_159,Biratnagar,Regular,Accessories,Watch
+O5297,2025-09-18,C1117,P109,4,0.1,Delivered,Website,Khalti,1200.0,4320.0,2025.0,September,4800.0,4320.0,Customer_117,Chitwan,VIP,Fashion,T-Shirt
+O5298,2025-12-25,C1069,P109,1,0.1,Delivered,Marketplace,Khalti,1200.0,1080.0,2025.0,December,1200.0,1080.0,Customer_069,Kathmandu,Regular,Fashion,T-Shirt
+O5299,2025-10-21,C1075,P101,3,0.1,Returned,Mobile App,Cash on Delivery,65000.0,175500.0,2025.0,October,195000.0,175500.0,Customer_075,Kathmandu,Regular,Electronics,Laptop
+O5300,2025-08-15,C1094,P105,1,0.05,Delivered,Mobile App,Card,18000.0,17100.0,2025.0,August,18000.0,17100.0,Customer_094,Pokhara,Regular,Furniture,Desk
+O5301,2025-11-17,C1016,P108,1,0.0,Cancelled,Marketplace,Card,6500.0,6500.0,2025.0,November,6500.0,6500.0,Customer_016,Kathmandu,Regular,Fashion,Running Shoes
+O5302,2025-06-24,C1134,P110,4,0.0,Delivered,Website,eSewa,8500.0,34000.0,2025.0,June,34000.0,34000.0,Customer_134,Pokhara,Regular,Accessories,Watch
+O5303,2025-12-26,C1118,P107,4,0.0,Delivered,Website,Khalti,900.0,3600.0,2025.0,December,3600.0,3600.0,Customer_118,Biratnagar,Premium,Accessories,Water Bottle
+O5304,2025-10-05,C1132,P111,1,0.0,Delivered,Mobile App,eSewa,28000.0,28000.0,2025.0,October,28000.0,28000.0,Customer_132,Dharan,Regular,Electronics,Tablet
+O5305,2025-08-26,C1097,P104,1,0.05,Returned,Website,Khalti,12500.0,11875.0,2025.0,August,12500.0,11875.0,Customer_097,Pokhara,Regular,Furniture,Office Chair
+O5306,2025-11-26,C1141,P102,4,0.05,Delivered,Website,eSewa,42000.0,159600.0,2025.0,November,168000.0,159600.0,Customer_141,Lalitpur,VIP,Electronics,Smartphone
+O5307,2025-07-08,C1171,P102,4,0.1,Delivered,Website,eSewa,42000.0,151200.0,2025.0,July,168000.0,151200.0,Customer_171,Pokhara,Regular,Electronics,Smartphone
+O5308,2025-09-21,C1103,P107,1,0.05,Delivered,Website,Cash on Delivery,900.0,855.0,2025.0,September,900.0,855.0,Customer_103,Kathmandu,Regular,Accessories,Water Bottle
+O5309,2025-04-14,C1080,P108,3,0.1,Delivered,Marketplace,Khalti,6500.0,15795.0,2025.0,April,19500.0,17550.0,Customer_080,Chitwan,Regular,Fashion,Running Shoes
+O5310,2025-12-18,C1019,P104,2,0.1,Delivered,Mobile App,Card,12500.0,22500.0,2025.0,December,25000.0,22500.0,Customer_019,Chitwan,Regular,Furniture,Office Chair
+O5311,2025-08-16,C1141,P110,3,0.0,Delivered,Website,eSewa,8500.0,25500.0,2025.0,August,25500.0,25500.0,Customer_141,Lalitpur,VIP,Accessories,Watch
+O5312,2025-10-13,C1163,P109,2,0.0,Delivered,Website,eSewa,1200.0,2400.0,2025.0,October,2400.0,2400.0,Customer_163,Kathmandu,Premium,Fashion,T-Shirt
+O5313,2025-06-18,C1126,P105,1,0.1,Delivered,Mobile App,Khalti,18000.0,16200.0,2025.0,June,18000.0,16200.0,Customer_126,Lalitpur,Regular,Furniture,Desk
+O5314,2025-11-13,C1156,P103,2,0.1,Delivered,Mobile App,eSewa,3500.0,6300.0,2025.0,November,7000.0,6300.0,Customer_156,Biratnagar,Regular,Electronics,Headphones
+O5315,2025-01-28,C1156,P109,3,0.0,Delivered,Marketplace,eSewa,1200.0,3600.0,2025.0,January,3600.0,3600.0,Customer_156,Biratnagar,Regular,Fashion,T-Shirt
+O5316,2025-02-11,C1144,P109,4,0.0,Delivered,Marketplace,Card,1200.0,4800.0,2025.0,February,4800.0,4800.0,Customer_144,Bhaktapur,Regular,Fashion,T-Shirt
+O5317,2025-07-05,C1091,P103,1,0.1,Delivered,Website,eSewa,3500.0,3150.0,2025.0,July,3500.0,3150.0,Customer_091,Kathmandu,Regular,Electronics,Headphones
+O5318,2025-09-25,C1018,P104,4,0.1,Delivered,Website,eSewa,12500.0,45000.0,2025.0,September,50000.0,45000.0,Customer_018,Kathmandu,Premium,Furniture,Office Chair
+O5319,2025-10-23,C1001,P106,3,0.0,Delivered,Mobile App,Cash on Delivery,2800.0,8400.0,2025.0,October,8400.0,8400.0,Customer_001,Chitwan,Premium,Accessories,Backpack
+O5320,2025-06-10,C1037,P107,4,0.05,Delivered,Mobile App,Khalti,900.0,3420.0,2025.0,June,3600.0,3420.0,Customer_037,Kathmandu,Regular,Accessories,Water Bottle
+O5321,2025-08-26,C1078,P102,4,0.15,Delivered,Mobile App,Cash on Delivery,42000.0,142800.0,2025.0,August,168000.0,142800.0,Customer_078,Biratnagar,Regular,Electronics,Smartphone
+O5322,2025-07-21,C1134,P112,1,0.0,Delivered,Mobile App,Khalti,9500.0,9500.0,2025.0,July,9500.0,9500.0,Customer_134,Pokhara,Regular,Furniture,Bookshelf
+O5323,2025-12-17,C1083,P105,1,0.15,Delivered,Mobile App,Cash on Delivery,18000.0,15300.0,2025.0,December,18000.0,15300.0,Customer_083,Chitwan,Regular,Furniture,Desk
+O5324,2025-08-27,C1005,P105,4,0.0,Delivered,Website,eSewa,18000.0,72000.0,2025.0,August,72000.0,72000.0,Customer_005,Kathmandu,Premium,Furniture,Desk
+O5325,2025-06-02,C1038,P101,1,0.05,Cancelled,Website,Khalti,65000.0,61750.0,2025.0,June,65000.0,61750.0,Customer_038,Lalitpur,Regular,Electronics,Laptop
+O5326,2025-12-20,C1177,P111,1,0.05,Delivered,Website,Cash on Delivery,28000.0,26600.0,2025.0,December,28000.0,26600.0,Customer_177,Lalitpur,Premium,Electronics,Tablet
+O5327,2025-02-09,C1178,P103,2,0.0,Cancelled,Website,Card,3500.0,7000.0,2025.0,February,7000.0,7000.0,Customer_178,Dharan,Premium,Electronics,Headphones
+O5328,2025-12-26,C1068,P112,4,0.15,Delivered,Website,Khalti,9500.0,32300.0,2025.0,December,38000.0,32300.0,Customer_068,Pokhara,Regular,Furniture,Bookshelf
+O5329,2025-02-26,C1145,P106,4,0.05,Delivered,Mobile App,Khalti,2800.0,10640.0,2025.0,February,11200.0,10640.0,Customer_145,Lalitpur,Premium,Accessories,Backpack
+O5330,2025-04-16,C1130,P111,3,0.2,Delivered,Website,eSewa,28000.0,67200.0,2025.0,April,84000.0,67200.0,Customer_130,Bhaktapur,Regular,Electronics,Tablet
+O5331,2025-10-27,C1168,P103,1,0.0,Processing,Website,eSewa,3500.0,3500.0,2025.0,October,3500.0,3500.0,Customer_168,Chitwan,Regular,Electronics,Headphones
+O5332,2025-09-25,C1160,P102,2,0.15,Delivered,Mobile App,eSewa,42000.0,71400.0,2025.0,September,84000.0,71400.0,Customer_160,Chitwan,VIP,Electronics,Smartphone
+O5333,2025-12-21,C1114,P110,3,0.15,Delivered,Mobile App,Cash on Delivery,8500.0,21675.0,2025.0,December,25500.0,21675.0,Customer_114,Bhaktapur,Regular,Accessories,Watch
+O5334,2025-10-01,C1072,P110,1,0.1,Delivered,Website,eSewa,8500.0,7650.0,2025.0,October,8500.0,7650.0,Customer_072,Pokhara,Premium,Accessories,Watch
+O5335,2025-08-21,C1113,P107,3,0.0,Delivered,Marketplace,Cash on Delivery,900.0,2700.0,2025.0,August,2700.0,2700.0,Customer_113,Pokhara,VIP,Accessories,Water Bottle
+O5336,2025-05-07,C1058,P101,1,0.1,Delivered,Marketplace,eSewa,65000.0,58500.0,2025.0,May,65000.0,58500.0,Customer_058,Bhaktapur,Premium,Electronics,Laptop
+O5337,2025-01-02,C1063,P112,2,0.05,Delivered,Mobile App,Card,9500.0,18050.0,2025.0,January,19000.0,18050.0,Customer_063,Bhaktapur,Regular,Furniture,Bookshelf
+O5338,2025-02-15,C1110,P105,1,0.15,Delivered,Mobile App,Cash on Delivery,18000.0,15300.0,2025.0,February,18000.0,15300.0,Customer_110,Butwal,Regular,Furniture,Desk
+O5339,2025-04-19,C1103,P112,3,0.05,Processing,Website,eSewa,9500.0,27075.0,2025.0,April,28500.0,27075.0,Customer_103,Kathmandu,Regular,Furniture,Bookshelf
+O5340,2025-01-15,C1105,P111,4,0.0,Delivered,Marketplace,eSewa,28000.0,112000.0,2025.0,January,112000.0,112000.0,Customer_105,Chitwan,Regular,Electronics,Tablet
+O5341,2025-07-05,C1070,P111,1,0.0,Delivered,Website,eSewa,28000.0,28000.0,2025.0,July,28000.0,28000.0,Customer_070,Lalitpur,Regular,Electronics,Tablet
+O5342,2025-10-11,C1074,P109,4,0.1,Processing,Marketplace,Card,1200.0,4320.0,2025.0,October,4800.0,4320.0,Customer_074,Kathmandu,Regular,Fashion,T-Shirt
+O5343,2025-12-18,C1002,P109,3,0.2,Delivered,Mobile App,eSewa,1200.0,2880.0,2025.0,December,3600.0,2880.0,Customer_002,Lalitpur,Premium,Fashion,T-Shirt
+O5344,2025-06-28,C1109,P107,4,0.0,Delivered,Website,Khalti,900.0,3600.0,2025.0,June,3600.0,3600.0,Customer_109,Kathmandu,Regular,Accessories,Water Bottle
+O5345,2025-11-16,C1104,P101,4,0.1,Delivered,Website,Khalti,65000.0,234000.0,2025.0,November,260000.0,234000.0,Customer_104,Dharan,Regular,Electronics,Laptop
+O5346,2025-12-26,C1169,P105,1,0.15,Delivered,Mobile App,Cash on Delivery,18000.0,15300.0,2025.0,December,18000.0,15300.0,Customer_169,Pokhara,Regular,Furniture,Desk
+O5347,2025-11-10,C1091,P109,3,0.0,Delivered,Mobile App,Khalti,1200.0,3600.0,2025.0,November,3600.0,3600.0,Customer_091,Kathmandu,Regular,Fashion,T-Shirt
+O5348,2025-06-19,C1085,P110,3,0.0,Delivered,Website,Khalti,8500.0,25500.0,2025.0,June,25500.0,25500.0,Customer_085,Kathmandu,VIP,Accessories,Watch
+O5349,2025-04-29,C1013,P107,1,0.1,Cancelled,Mobile App,Card,900.0,810.0,2025.0,April,900.0,810.0,Customer_013,Unavailable,Regular,Accessories,Water Bottle
+O5350,2025-12-23,C1036,P109,2,0.1,Delivered,Marketplace,eSewa,1200.0,2160.0,2025.0,December,2400.0,2160.0,Customer_036,Kathmandu,Premium,Fashion,T-Shirt
+O5351,2025-03-30,C1061,P101,4,0.0,Delivered,Mobile App,Cash on Delivery,65000.0,260000.0,2025.0,March,260000.0,260000.0,Customer_061,Biratnagar,Premium,Electronics,Laptop
+O5352,2025-05-31,C1068,P106,3,0.15,Delivered,Mobile App,eSewa,2800.0,7140.0,2025.0,May,8400.0,7140.0,Customer_068,Pokhara,Regular,Accessories,Backpack
+O5353,2025-01-28,C1066,P107,2,0.05,Delivered,Website,Khalti,900.0,1710.0,2025.0,January,1800.0,1710.0,Customer_066,Bhaktapur,Premium,Accessories,Water Bottle
+O5354,2025-10-17,C1071,P111,2,0.15,Processing,Mobile App,Card,28000.0,47600.0,2025.0,October,56000.0,47600.0,Customer_071,Kathmandu,Premium,Electronics,Tablet
+O5355,2025-08-26,C1139,P104,4,0.15,Delivered,Website,Cash on Delivery,12500.0,42500.0,2025.0,August,50000.0,42500.0,Customer_139,Chitwan,Regular,Furniture,Office Chair
+O5356,2025-01-31,C1024,P103,2,0.15,Delivered,Marketplace,Cash on Delivery,3500.0,5950.0,2025.0,January,7000.0,5950.0,Customer_024,Butwal,Regular,Electronics,Headphones
+O5357,2025-03-23,C1060,P105,1,0.05,Delivered,Website,eSewa,18000.0,17100.0,2025.0,March,18000.0,17100.0,Customer_060,Kathmandu,Regular,Furniture,Desk
+O5358,2025-07-22,C1030,P103,3,0.0,Delivered,Mobile App,Khalti,3500.0,10500.0,2025.0,July,10500.0,10500.0,Customer_030,Biratnagar,Regular,Electronics,Headphones
+O5359,2025-07-17,C1056,P107,4,0.05,Delivered,Website,Khalti,900.0,3420.0,2025.0,July,3600.0,3420.0,Customer_056,Chitwan,Premium,Accessories,Water Bottle
+O5360,2025-10-20,C1124,P108,1,0.0,Delivered,Website,Khalti,6500.0,6500.0,2025.0,October,6500.0,6500.0,Customer_124,Pokhara,Regular,Fashion,Running Shoes
+O5361,2025-04-08,C1009,P110,2,0.1,Delivered,Mobile App,Khalti,8500.0,15300.0,2025.0,April,17000.0,15300.0,Customer_009,Kathmandu,Premium,Accessories,Watch
+O5362,2025-12-04,C1062,P112,2,0.0,Returned,Mobile App,Khalti,9500.0,19000.0,2025.0,December,19000.0,19000.0,Customer_062,Lalitpur,Premium,Furniture,Bookshelf
+O5363,2025-06-12,C1005,P101,1,0.05,Delivered,Mobile App,eSewa,65000.0,61750.0,2025.0,June,65000.0,61750.0,Customer_005,Kathmandu,Premium,Electronics,Laptop
+O5364,2025-10-28,C1172,P103,3,0.0,Delivered,Marketplace,eSewa,3500.0,10500.0,2025.0,October,10500.0,10500.0,Customer_172,Lalitpur,Regular,Electronics,Headphones
+O5365,2025-03-29,C1131,P104,2,0.0,Returned,Marketplace,Khalti,12500.0,25000.0,2025.0,March,25000.0,25000.0,Customer_131,Kathmandu,Regular,Furniture,Office Chair
+O5366,2025-01-14,C1044,P103,1,0.0,Processing,Marketplace,eSewa,3500.0,3500.0,2025.0,January,3500.0,3500.0,Customer_044,Pokhara,VIP,Electronics,Headphones
+O5367,2025-01-21,C1036,P110,2,0.1,Delivered,Website,Card,8500.0,15300.0,2025.0,January,17000.0,15300.0,Customer_036,Kathmandu,Premium,Accessories,Watch
+O5368,2025-05-17,C1018,P102,4,0.1,Delivered,Mobile App,Cash on Delivery,42000.0,151200.0,2025.0,May,168000.0,151200.0,Customer_018,Kathmandu,Premium,Electronics,Smartphone
+O5369,2025-12-14,C1086,P101,4,0.0,Delivered,Marketplace,eSewa,65000.0,260000.0,2025.0,December,260000.0,260000.0,Customer_086,Kathmandu,Regular,Electronics,Laptop
+O5370,2025-01-18,C1136,P111,3,0.15,Delivered,Website,Cash on Delivery,28000.0,71400.0,2025.0,January,84000.0,71400.0,Customer_136,Kathmandu,Regular,Electronics,Tablet
+O5371,2025-05-15,C1106,P112,2,0.15,Delivered,Website,Cash on Delivery,9500.0,16150.0,2025.0,May,19000.0,16150.0,Customer_106,Biratnagar,Regular,Furniture,Bookshelf
+O5372,2025-02-09,C1159,P103,4,0.0,Processing,Marketplace,eSewa,3500.0,14000.0,2025.0,February,14000.0,14000.0,Customer_159,Biratnagar,Regular,Electronics,Headphones
+O5373,2025-12-07,C1062,P104,1,0.1,Processing,Mobile App,eSewa,12500.0,11250.0,2025.0,December,12500.0,11250.0,Customer_062,Lalitpur,Premium,Furniture,Office Chair
+O5374,2025-09-04,C1051,P107,3,0.05,Delivered,Mobile App,eSewa,900.0,2565.0,2025.0,September,2700.0,2565.0,Customer_051,Kathmandu,Regular,Accessories,Water Bottle
+O5375,2025-10-06,C1087,P107,3,0.0,Delivered,Marketplace,eSewa,900.0,2700.0,2025.0,October,2700.0,2700.0,Customer_087,Biratnagar,Regular,Accessories,Water Bottle
+O5376,2025-09-18,C1037,P112,3,0.05,Returned,Mobile App,Cash on Delivery,9500.0,27075.0,2025.0,September,28500.0,27075.0,Customer_037,Kathmandu,Regular,Furniture,Bookshelf
+O5377,2025-08-28,C1176,P105,1,0.0,Processing,Mobile App,Card,18000.0,18000.0,2025.0,August,18000.0,18000.0,Customer_176,Kathmandu,Regular,Furniture,Desk
+O5378,2025-10-10,C1034,P101,3,0.15,Delivered,Website,eSewa,65000.0,165750.0,2025.0,October,195000.0,165750.0,Customer_034,Pokhara,Premium,Electronics,Laptop
+O5379,2025-01-03,C1087,P106,3,0.15,Delivered,Website,Cash on Delivery,2800.0,7140.0,2025.0,January,8400.0,7140.0,Customer_087,Biratnagar,Regular,Accessories,Backpack
+O5380,2025-11-12,C1094,P107,4,0.15,Cancelled,Website,eSewa,900.0,3060.0,2025.0,November,3600.0,3060.0,Customer_094,Pokhara,Regular,Accessories,Water Bottle
+O5381,2025-09-28,C1011,P107,1,0.1,Delivered,Mobile App,Cash on Delivery,900.0,810.0,2025.0,September,900.0,810.0,Customer_011,Pokhara,VIP,Accessories,Water Bottle
+O5382,2025-09-27,C1085,P107,3,0.1,Delivered,Marketplace,Cash on Delivery,900.0,2430.0,2025.0,September,2700.0,2430.0,Customer_085,Kathmandu,VIP,Accessories,Water Bottle
+O5383,2025-05-24,C1082,P112,4,0.2,Processing,Website,Khalti,9500.0,30400.0,2025.0,May,38000.0,30400.0,Customer_082,Pokhara,Premium,Furniture,Bookshelf
+O5384,2025-10-20,C1047,P110,2,0.0,Processing,Website,eSewa,8500.0,17000.0,2025.0,October,17000.0,17000.0,Customer_047,Pokhara,Regular,Accessories,Watch
+O5385,2025-05-20,C1024,P104,3,0.0,Returned,Marketplace,Cash on Delivery,12500.0,37500.0,2025.0,May,37500.0,37500.0,Customer_024,Butwal,Regular,Furniture,Office Chair
+O5386,2025-01-18,C1009,P105,1,0.1,Cancelled,Website,Card,18000.0,16200.0,2025.0,January,18000.0,16200.0,Customer_009,Kathmandu,Premium,Furniture,Desk
+O5387,2025-11-28,C1002,P109,3,0.0,Delivered,Mobile App,eSewa,1200.0,3600.0,2025.0,November,3600.0,3600.0,Customer_002,Lalitpur,Premium,Fashion,T-Shirt
+O5388,2025-03-27,C1087,P105,3,0.0,Delivered,Mobile App,eSewa,18000.0,54000.0,2025.0,March,54000.0,54000.0,Customer_087,Biratnagar,Regular,Furniture,Desk
+O5389,2025-02-07,C1017,P106,1,0.0,Delivered,Mobile App,eSewa,2800.0,2800.0,2025.0,February,2800.0,2800.0,Customer_017,Bhaktapur,Regular,Accessories,Backpack
+O5390,2025-08-15,C1173,P103,1,0.1,Delivered,Website,Khalti,3500.0,3150.0,2025.0,August,3500.0,3150.0,Customer_173,Kathmandu,Regular,Electronics,Headphones
+O5391,2025-03-27,C1045,P104,3,0.0,Delivered,Mobile App,Cash on Delivery,12500.0,37500.0,2025.0,March,37500.0,37500.0,Customer_045,Butwal,Regular,Furniture,Office Chair
+O5392,2025-11-10,C1118,P109,1,0.0,Delivered,Website,Cash on Delivery,1200.0,1200.0,2025.0,November,1200.0,1200.0,Customer_118,Biratnagar,Premium,Fashion,T-Shirt
+O5393,2025-06-11,C1122,P111,2,0.0,Delivered,Mobile App,Cash on Delivery,28000.0,56000.0,2025.0,June,56000.0,56000.0,Customer_122,Biratnagar,Regular,Electronics,Tablet
+O5394,2025-01-02,C1090,P110,1,0.05,Delivered,Website,Card,8500.0,8075.0,2025.0,January,8500.0,8075.0,Customer_090,Lalitpur,Regular,Accessories,Watch
+O5395,2025-12-14,C1160,P104,4,0.15,Delivered,Mobile App,Cash on Delivery,12500.0,42500.0,2025.0,December,50000.0,42500.0,Customer_160,Chitwan,VIP,Furniture,Office Chair
+O5396,2025-07-07,C1020,P102,3,0.0,Delivered,Mobile App,eSewa,42000.0,126000.0,2025.0,July,126000.0,126000.0,Customer_020,Biratnagar,Regular,Electronics,Smartphone
+O5397,2025-04-06,C1043,P102,4,0.1,Delivered,Website,Khalti,42000.0,151200.0,2025.0,April,168000.0,151200.0,Customer_043,Biratnagar,Premium,Electronics,Smartphone
+O5398,2025-09-05,C1046,P105,1,0.1,Delivered,Website,eSewa,18000.0,16200.0,2025.0,September,18000.0,16200.0,Customer_046,Chitwan,VIP,Furniture,Desk
+O5399,2025-07-13,C1025,P107,1,0.0,Returned,Website,Khalti,900.0,900.0,2025.0,July,900.0,900.0,Customer_025,Chitwan,Regular,Accessories,Water Bottle
+O5400,2025-01-11,C1054,P111,3,0.15,Delivered,Website,Card,28000.0,71400.0,2025.0,January,84000.0,71400.0,Customer_054,Biratnagar,Regular,Electronics,Tablet
+O5401,2025-10-05,C9999,P111,3,0.1,Delivered,Website,Cash on Delivery,28000.0,75600.0,2025.0,October,84000.0,75600.0,,,,Electronics,Tablet
+O5402,2025-05-27,C1138,P101,4,0.1,Delivered,Marketplace,Card,65000.0,234000.0,2025.0,May,260000.0,234000.0,Customer_138,Lalitpur,Premium,Electronics,Laptop
+O5403,2025-09-13,C1055,P109,4,0.0,Delivered,Website,Khalti,1200.0,4800.0,2025.0,September,4800.0,4800.0,Customer_055,Biratnagar,VIP,Fashion,T-Shirt
+O5404,2025-11-23,C1158,P104,4,0.0,Delivered,Marketplace,Khalti,12500.0,50000.0,2025.0,November,50000.0,50000.0,Customer_158,Biratnagar,Premium,Furniture,Office Chair
+O5405,2025-08-11,C1140,P103,1,0.2,Delivered,Marketplace,Khalti,3500.0,2800.0,2025.0,August,3500.0,2800.0,Customer_140,Kathmandu,VIP,Electronics,Headphones
+O5406,2025-09-03,C1163,P107,2,0.1,Delivered,Website,eSewa,900.0,1620.0,2025.0,September,1800.0,1620.0,Customer_163,Kathmandu,Premium,Accessories,Water Bottle
+O5407,2025-04-03,C1019,P101,4,0.15,Delivered,Mobile App,eSewa,65000.0,221000.0,2025.0,April,260000.0,221000.0,Customer_019,Chitwan,Regular,Electronics,Laptop
+O5408,2025-03-28,C1178,P105,3,0.15,Delivered,Marketplace,Khalti,18000.0,45900.0,2025.0,March,54000.0,45900.0,Customer_178,Dharan,Premium,Furniture,Desk
+O5409,2025-06-01,C1111,P107,4,0.0,Delivered,Mobile App,eSewa,900.0,3600.0,2025.0,June,3600.0,3600.0,Customer_111,Lalitpur,Premium,Accessories,Water Bottle
+O5410,2025-11-08,C1177,P104,3,0.1,Delivered,Mobile App,Card,12500.0,33750.0,2025.0,November,37500.0,33750.0,Customer_177,Lalitpur,Premium,Furniture,Office Chair
+O5411,2025-07-11,C1064,P108,1,0.05,Delivered,Mobile App,eSewa,6500.0,6175.0,2025.0,July,6500.0,6175.0,Customer_064,Chitwan,Regular,Fashion,Running Shoes
+O5412,2025-05-08,C1172,P106,2,0.1,Delivered,Website,eSewa,2800.0,5040.0,2025.0,May,5600.0,5040.0,Customer_172,Lalitpur,Regular,Accessories,Backpack
+O5413,2025-10-12,C1106,P110,4,0.0,Returned,Mobile App,Cash on Delivery,8500.0,34000.0,2025.0,October,34000.0,34000.0,Customer_106,Biratnagar,Regular,Accessories,Watch
+O5414,2025-11-08,C1013,P103,3,0.0,Delivered,Marketplace,eSewa,3500.0,10500.0,2025.0,November,10500.0,10500.0,Customer_013,Unavailable,Regular,Electronics,Headphones
+O5415,2025-11-26,C1074,P101,1,0.1,Delivered,Marketplace,Card,65000.0,58500.0,2025.0,November,65000.0,58500.0,Customer_074,Kathmandu,Regular,Electronics,Laptop
+O5416,2025-04-20,C1025,P107,1,0.1,Delivered,Website,Cash on Delivery,900.0,810.0,2025.0,April,900.0,810.0,Customer_025,Chitwan,Regular,Accessories,Water Bottle
+O5417,2025-09-17,C1170,P104,4,0.1,Delivered,Mobile App,eSewa,12500.0,45000.0,2025.0,September,50000.0,45000.0,Customer_170,Dharan,Regular,Furniture,Office Chair
+O5418,2025-08-04,C1055,P109,4,0.0,Delivered,Website,Cash on Delivery,1200.0,4800.0,2025.0,August,4800.0,4800.0,Customer_055,Biratnagar,VIP,Fashion,T-Shirt
+O5419,2025-06-13,C1041,P102,4,0.0,Cancelled,Marketplace,Cash on Delivery,42000.0,168000.0,2025.0,June,168000.0,168000.0,Customer_041,Lalitpur,Regular,Electronics,Smartphone
+O5420,2025-05-25,C1100,P107,1,0.2,Returned,Website,Cash on Delivery,900.0,720.0,2025.0,May,900.0,720.0,Customer_100,Dharan,Premium,Accessories,Water Bottle
+O5421,2025-02-11,C1077,P112,3,0.05,Delivered,Marketplace,Cash on Delivery,9500.0,27075.0,2025.0,February,28500.0,27075.0,Customer_077,Pokhara,Premium,Furniture,Bookshelf
+O5422,2025-04-11,C1018,P102,4,0.05,Delivered,Marketplace,Cash on Delivery,42000.0,159600.0,2025.0,April,168000.0,159600.0,Customer_018,Kathmandu,Premium,Electronics,Smartphone
+O5423,2025-07-20,C1147,P104,3,0.1,Returned,Website,Cash on Delivery,12500.0,33750.0,2025.0,July,37500.0,33750.0,Customer_147,Pokhara,Premium,Furniture,Office Chair
+O5424,2025-11-20,C1153,P111,3,0.05,Delivered,Website,Khalti,28000.0,79800.0,2025.0,November,84000.0,79800.0,Customer_153,Kathmandu,Premium,Electronics,Tablet
+O5425,2025-11-13,C1134,P107,2,0.1,Delivered,Marketplace,Cash on Delivery,900.0,1620.0,2025.0,November,1800.0,1620.0,Customer_134,Pokhara,Regular,Accessories,Water Bottle
+O5426,2025-03-10,C1112,P103,1,0.05,Delivered,Website,Card,3500.0,3325.0,2025.0,March,3500.0,3325.0,Customer_112,Kathmandu,Regular,Electronics,Headphones
+O5427,2025-09-05,C1073,P103,2,0.15,Delivered,Mobile App,Cash on Delivery,3500.0,5950.0,2025.0,September,7000.0,5950.0,Customer_073,Butwal,Regular,Electronics,Headphones
+O5428,2025-01-31,C1098,P110,3,0.15,Delivered,Marketplace,Cash on Delivery,8500.0,21675.0,2025.0,January,25500.0,21675.0,Customer_098,Kathmandu,Regular,Accessories,Watch
+O5429,2025-09-04,C1094,P111,1,0.15,Delivered,Mobile App,Khalti,28000.0,23800.0,2025.0,September,28000.0,23800.0,Customer_094,Pokhara,Regular,Electronics,Tablet
+O5430,2025-05-05,C1030,P105,1,0.1,Processing,Website,Cash on Delivery,18000.0,16200.0,2025.0,May,18000.0,16200.0,Customer_030,Biratnagar,Regular,Furniture,Desk
+O5431,2025-06-14,C1015,P106,2,0.05,Delivered,Mobile App,Card,2800.0,5320.0,2025.0,June,5600.0,5320.0,Customer_015,Lalitpur,Regular,Accessories,Backpack
+O5432,2025-09-19,C1046,P110,4,0.1,Delivered,Website,eSewa,8500.0,30600.0,2025.0,September,34000.0,30600.0,Customer_046,Chitwan,VIP,Accessories,Watch
+O5433,2025-06-05,C1082,P103,3,0.15,Delivered,Marketplace,eSewa,3500.0,8925.0,2025.0,June,10500.0,8925.0,Customer_082,Pokhara,Premium,Electronics,Headphones
+O5434,2025-10-22,C1029,P103,3,0.1,Delivered,Website,Khalti,3500.0,9450.0,2025.0,October,10500.0,9450.0,Customer_029,Kathmandu,Regular,Electronics,Headphones
+O5435,2025-07-14,C1020,P110,3,0.1,Delivered,Website,Khalti,8500.0,22950.0,2025.0,July,25500.0,22950.0,Customer_020,Biratnagar,Regular,Accessories,Watch
+O5436,2025-12-31,C1154,P103,1,0.1,Delivered,Website,Cash on Delivery,3500.0,3150.0,2025.0,December,3500.0,3150.0,Customer_154,Bhaktapur,Premium,Electronics,Headphones
+O5437,2025-08-21,C1068,P110,2,0.1,Delivered,Marketplace,eSewa,8500.0,15300.0,2025.0,August,17000.0,15300.0,Customer_068,Pokhara,Regular,Accessories,Watch
+O5438,2025-04-19,C1106,P106,1,0.1,Delivered,Website,Khalti,2800.0,2520.0,2025.0,April,2800.0,2520.0,Customer_106,Biratnagar,Regular,Accessories,Backpack
+O5439,2025-10-10,C1095,P112,4,0.0,Delivered,Marketplace,Cash on Delivery,9500.0,38000.0,2025.0,October,38000.0,38000.0,Customer_095,Pokhara,Premium,Furniture,Bookshelf
+O5440,2025-05-29,C1133,P101,4,0.05,Delivered,Mobile App,Cash on Delivery,65000.0,247000.0,2025.0,May,260000.0,247000.0,Customer_133,Bhaktapur,Regular,Electronics,Laptop
+O5441,2025-07-14,C1134,P112,2,0.1,Delivered,Marketplace,Cash on Delivery,9500.0,17100.0,2025.0,July,19000.0,17100.0,Customer_134,Pokhara,Regular,Furniture,Bookshelf
+O5442,2025-02-19,C1054,P103,2,0.0,Delivered,Marketplace,Cash on Delivery,3500.0,7000.0,2025.0,February,7000.0,7000.0,Customer_054,Biratnagar,Regular,Electronics,Headphones
+O5443,2025-02-13,C1153,P101,2,0.15,Cancelled,Marketplace,Cash on Delivery,65000.0,110500.0,2025.0,February,130000.0,110500.0,Customer_153,Kathmandu,Premium,Electronics,Laptop
+O5444,2025-07-29,C1067,P109,4,0.1,Cancelled,Marketplace,Cash on Delivery,1200.0,4320.0,2025.0,July,4800.0,4320.0,Customer_067,Bhaktapur,Regular,Fashion,T-Shirt
+O5445,2025-03-10,C1151,P107,2,0.0,Delivered,Website,Cash on Delivery,900.0,1800.0,2025.0,March,1800.0,1800.0,Customer_151,Chitwan,Premium,Accessories,Water Bottle
+O5446,2025-12-31,C1073,P111,4,0.15,Delivered,Mobile App,Khalti,28000.0,95200.0,2025.0,December,112000.0,95200.0,Customer_073,Butwal,Regular,Electronics,Tablet
+O5447,2025-11-09,C1020,P102,2,0.1,Delivered,Mobile App,Cash on Delivery,42000.0,75600.0,2025.0,November,84000.0,75600.0,Customer_020,Biratnagar,Regular,Electronics,Smartphone
+O5448,2025-09-13,C1137,P101,3,0.1,Delivered,Mobile App,eSewa,65000.0,175500.0,2025.0,September,195000.0,175500.0,Customer_137,Dharan,Regular,Electronics,Laptop
+O5449,2025-09-26,C1006,P107,3,0.05,Delivered,Marketplace,eSewa,900.0,2565.0,2025.0,September,2700.0,2565.0,Customer_006,Dharan,Premium,Accessories,Water Bottle
+O5450,2025-08-06,C1140,P111,2,0.15,Delivered,Marketplace,Khalti,28000.0,47600.0,2025.0,August,56000.0,47600.0,Customer_140,Kathmandu,VIP,Electronics,Tablet
+O5451,2025-01-23,C1008,P999,4,0.05,Delivered,Mobile App,Card,,,2025.0,January,,,Customer_008,Chitwan,Regular,,
+O5452,2025-05-24,C1038,P110,3,0.1,Delivered,Mobile App,Cash on Delivery,8500.0,22950.0,2025.0,May,25500.0,22950.0,Customer_038,Lalitpur,Regular,Accessories,Watch
+O5453,2025-06-30,C1109,P111,4,0.0,Delivered,Mobile App,eSewa,28000.0,112000.0,2025.0,June,112000.0,112000.0,Customer_109,Kathmandu,Regular,Electronics,Tablet
+O5454,2025-12-01,C1170,P111,4,0.1,Delivered,Website,Cash on Delivery,28000.0,100800.0,2025.0,December,112000.0,100800.0,Customer_170,Dharan,Regular,Electronics,Tablet
+O5455,2025-03-22,C1074,P107,1,0.1,Cancelled,Website,eSewa,900.0,810.0,2025.0,March,900.0,810.0,Customer_074,Kathmandu,Regular,Accessories,Water Bottle
+O5456,2025-07-01,C1022,P109,1,0.1,Processing,Website,Cash on Delivery,1200.0,1080.0,2025.0,July,1200.0,1080.0,Customer_022,Pokhara,VIP,Fashion,T-Shirt
+O5457,2025-05-06,C1042,P107,3,0.05,Delivered,Website,Cash on Delivery,900.0,2565.0,2025.0,May,2700.0,2565.0,Customer_042,Butwal,Regular,Accessories,Water Bottle
+O5458,2025-02-19,C1162,P109,2,0.15,Processing,Website,Cash on Delivery,1200.0,2040.0,2025.0,February,2400.0,2040.0,Customer_162,Butwal,VIP,Fashion,T-Shirt
+O5459,2025-02-07,C1131,P107,2,0.1,Delivered,Mobile App,Cash on Delivery,900.0,1620.0,2025.0,February,1800.0,1620.0,Customer_131,Kathmandu,Regular,Accessories,Water Bottle
+O5460,2025-05-14,C1019,P107,1,0.0,Processing,Mobile App,Khalti,900.0,900.0,2025.0,May,900.0,900.0,Customer_019,Chitwan,Regular,Accessories,Water Bottle
+O5461,2025-01-31,C1070,P106,2,0.2,Processing,Marketplace,Khalti,2800.0,4480.0,2025.0,January,5600.0,4480.0,Customer_070,Lalitpur,Regular,Accessories,Backpack
+O5462,2025-01-25,C1048,P108,2,0.1,Delivered,Mobile App,Card,6500.0,11700.0,2025.0,January,13000.0,11700.0,Customer_048,Unavailable,Regular,Fashion,Running Shoes
+O5463,2025-05-09,C1033,P110,2,0.2,Cancelled,Website,Cash on Delivery,8500.0,13600.0,2025.0,May,17000.0,13600.0,Customer_033,Pokhara,Regular,Accessories,Watch
+O5464,2025-03-15,C1153,P112,3,0.2,Processing,Website,Khalti,9500.0,22800.0,2025.0,March,28500.0,22800.0,Customer_153,Kathmandu,Premium,Furniture,Bookshelf
+O5465,2025-07-22,C1112,P108,3,0.15,Returned,Website,Khalti,6500.0,16575.0,2025.0,July,19500.0,16575.0,Customer_112,Kathmandu,Regular,Fashion,Running Shoes
+O5466,2025-01-07,C1033,P102,2,0.1,Processing,Marketplace,eSewa,42000.0,75600.0,2025.0,January,84000.0,75600.0,Customer_033,Pokhara,Regular,Electronics,Smartphone
+O5467,2025-04-21,C1118,P108,1,0.1,Delivered,Website,eSewa,6500.0,5850.0,2025.0,April,6500.0,5850.0,Customer_118,Biratnagar,Premium,Fashion,Running Shoes
+O5468,2025-06-15,C1075,P104,3,0.0,Delivered,Mobile App,eSewa,12500.0,37500.0,2025.0,June,37500.0,37500.0,Customer_075,Kathmandu,Regular,Furniture,Office Chair
+O5469,2025-12-18,C1012,P101,1,0.05,Returned,Marketplace,Khalti,65000.0,61750.0,2025.0,December,65000.0,61750.0,Customer_012,Dharan,Regular,Electronics,Laptop
+O5470,2025-08-20,C1081,P101,2,0.1,Delivered,Marketplace,Card,65000.0,117000.0,2025.0,August,130000.0,117000.0,Customer_081,Biratnagar,Regular,Electronics,Laptop
+O5471,2025-11-18,C1034,P108,2,0.05,Delivered,Website,Khalti,6500.0,12350.0,2025.0,November,13000.0,12350.0,Customer_034,Pokhara,Premium,Fashion,Running Shoes
+O5472,2025-05-06,C1045,P112,1,0.15,Delivered,Website,eSewa,9500.0,8075.0,2025.0,May,9500.0,8075.0,Customer_045,Butwal,Regular,Furniture,Bookshelf
+O5473,2025-06-14,C1159,P107,2,0.0,Delivered,Website,eSewa,900.0,1800.0,2025.0,June,1800.0,1800.0,Customer_159,Biratnagar,Regular,Accessories,Water Bottle
+O5474,2025-06-03,C1128,P106,2,0.05,Delivered,Website,Khalti,2800.0,5320.0,2025.0,June,5600.0,5320.0,Customer_128,Kathmandu,Premium,Accessories,Backpack
+O5475,2025-11-20,C1025,P102,4,0.05,Delivered,Website,Cash on Delivery,42000.0,159600.0,2025.0,November,168000.0,159600.0,Customer_025,Chitwan,Regular,Electronics,Smartphone
+O5476,2025-12-17,C1154,P109,4,0.05,Delivered,Mobile App,Khalti,1200.0,4560.0,2025.0,December,4800.0,4560.0,Customer_154,Bhaktapur,Premium,Fashion,T-Shirt
+O5477,2025-12-18,C1104,P101,1,0.0,Delivered,Marketplace,Cash on Delivery,65000.0,65000.0,2025.0,December,65000.0,65000.0,Customer_104,Dharan,Regular,Electronics,Laptop
+O5478,2025-10-02,C1158,P111,3,0.0,Returned,Mobile App,Cash on Delivery,28000.0,84000.0,2025.0,October,84000.0,84000.0,Customer_158,Biratnagar,Premium,Electronics,Tablet
+O5479,2025-07-03,C1135,P110,3,0.15,Delivered,Mobile App,eSewa,8500.0,21675.0,2025.0,July,25500.0,21675.0,Customer_135,Bhaktapur,Regular,Accessories,Watch
+O5480,2025-07-17,C1062,P112,2,0.05,Delivered,Website,Cash on Delivery,9500.0,18050.0,2025.0,July,19000.0,18050.0,Customer_062,Lalitpur,Premium,Furniture,Bookshelf
+O5481,2025-12-24,C1097,P104,2,0.0,Delivered,Marketplace,Card,12500.0,25000.0,2025.0,December,25000.0,25000.0,Customer_097,Pokhara,Regular,Furniture,Office Chair
+O5482,2025-04-14,C1096,P102,4,0.0,Processing,Mobile App,Khalti,42000.0,168000.0,2025.0,April,168000.0,168000.0,Customer_096,Biratnagar,Regular,Electronics,Smartphone
+O5483,2025-05-07,C1130,P104,2,0.05,Delivered,Marketplace,eSewa,12500.0,23750.0,2025.0,May,25000.0,23750.0,Customer_130,Bhaktapur,Regular,Furniture,Office Chair
+O5484,2025-11-24,C1045,P110,1,0.0,Delivered,Marketplace,Card,8500.0,8500.0,2025.0,November,8500.0,8500.0,Customer_045,Butwal,Regular,Accessories,Watch
+O5485,2025-05-22,C1060,P103,2,0.1,Delivered,Website,Card,3500.0,6300.0,2025.0,May,7000.0,6300.0,Customer_060,Kathmandu,Regular,Electronics,Headphones
+O5486,2025-03-27,C1045,P111,2,0.1,Delivered,Website,Khalti,28000.0,50400.0,2025.0,March,56000.0,50400.0,Customer_045,Butwal,Regular,Electronics,Tablet
+O5487,2025-07-24,C1054,P102,2,0.0,Delivered,Website,Khalti,42000.0,84000.0,2025.0,July,84000.0,84000.0,Customer_054,Biratnagar,Regular,Electronics,Smartphone
+O5488,2025-04-29,C1030,P101,1,0.1,Processing,Mobile App,eSewa,65000.0,58500.0,2025.0,April,65000.0,58500.0,Customer_030,Biratnagar,Regular,Electronics,Laptop
+O5489,2025-11-22,C1007,P103,1,0.0,Delivered,Marketplace,Cash on Delivery,3500.0,3500.0,2025.0,November,3500.0,3500.0,Customer_007,Chitwan,Regular,Electronics,Headphones
+O5490,2025-11-28,C1170,P110,4,0.0,Delivered,Website,Khalti,8500.0,34000.0,2025.0,November,34000.0,34000.0,Customer_170,Dharan,Regular,Accessories,Watch
+O5491,2025-04-22,C1014,P108,1,0.15,Returned,Mobile App,eSewa,6500.0,5525.0,2025.0,April,6500.0,5525.0,Customer_014,Chitwan,Premium,Fashion,Running Shoes
+O5492,2025-07-13,C1160,P105,3,0.05,Delivered,Mobile App,Cash on Delivery,18000.0,51300.0,2025.0,July,54000.0,51300.0,Customer_160,Chitwan,VIP,Furniture,Desk
+O5493,2025-12-26,C1001,P108,3,0.15,Returned,Website,Card,6500.0,16575.0,2025.0,December,19500.0,16575.0,Customer_001,Chitwan,Premium,Fashion,Running Shoes
+O5494,2025-09-28,C1140,P108,3,0.0,Delivered,Website,Cash on Delivery,6500.0,19500.0,2025.0,September,19500.0,19500.0,Customer_140,Kathmandu,VIP,Fashion,Running Shoes
+O5495,2025-03-20,C1060,P107,4,0.0,Delivered,Mobile App,eSewa,900.0,3600.0,2025.0,March,3600.0,3600.0,Customer_060,Kathmandu,Regular,Accessories,Water Bottle
+O5496,2025-08-04,C1094,P107,1,0.05,Processing,Mobile App,eSewa,900.0,855.0,2025.0,August,900.0,855.0,Customer_094,Pokhara,Regular,Accessories,Water Bottle
+O5497,2025-08-15,C1051,P102,2,0.05,Delivered,Mobile App,Card,42000.0,79800.0,2025.0,August,84000.0,79800.0,Customer_051,Kathmandu,Regular,Electronics,Smartphone
+O5498,2025-08-27,C1089,P104,1,0.2,Delivered,Website,Card,12500.0,10000.0,2025.0,August,12500.0,10000.0,Customer_089,Kathmandu,Regular,Furniture,Office Chair
+O5499,2025-01-10,C1082,P107,3,0.0,Processing,Mobile App,Khalti,900.0,2700.0,2025.0,January,2700.0,2700.0,Customer_082,Pokhara,Premium,Accessories,Water Bottle
+O5500,2025-04-20,C1096,P102,3,0.15,Delivered,Website,Cash on Delivery,42000.0,107100.0,2025.0,April,126000.0,107100.0,Customer_096,Biratnagar,Regular,Electronics,Smartphone
+O5501,2025-11-08,C1071,P106,4,0.15,Delivered,Marketplace,Khalti,2800.0,9520.0,2025.0,November,11200.0,9520.0,Customer_071,Kathmandu,Premium,Accessories,Backpack
+O5502,2025-03-30,C1097,P102,2,0.1,Delivered,Website,Khalti,42000.0,75600.0,2025.0,March,84000.0,75600.0,Customer_097,Pokhara,Regular,Electronics,Smartphone
+O5503,2025-04-20,C1149,P110,1,0.0,Delivered,Website,eSewa,8500.0,8500.0,2025.0,April,8500.0,8500.0,Customer_149,Lalitpur,Premium,Accessories,Watch
+O5504,2025-04-28,C1079,P102,4,0.05,Delivered,Mobile App,eSewa,42000.0,159600.0,2025.0,April,168000.0,159600.0,Customer_079,Bhaktapur,Regular,Electronics,Smartphone
+O5505,2025-03-06,C1066,P102,3,0.0,Delivered,Mobile App,eSewa,42000.0,126000.0,2025.0,March,126000.0,126000.0,Customer_066,Bhaktapur,Premium,Electronics,Smartphone
+O5506,2025-02-26,C1024,P108,4,0.1,Delivered,Mobile App,Cash on Delivery,6500.0,23400.0,2025.0,February,26000.0,23400.0,Customer_024,Butwal,Regular,Fashion,Running Shoes
+O5507,2025-05-07,C1065,P103,2,0.05,Delivered,Mobile App,eSewa,3500.0,6650.0,2025.0,May,7000.0,6650.0,Customer_065,Biratnagar,Regular,Electronics,Headphones
+O5508,2025-11-16,C1023,P105,2,0.15,Delivered,Marketplace,eSewa,18000.0,30600.0,2025.0,November,36000.0,30600.0,Customer_023,Dharan,Regular,Furniture,Desk
+O5509,2025-01-01,C1033,P104,2,0.1,Returned,Mobile App,Khalti,12500.0,22500.0,2025.0,January,25000.0,22500.0,Customer_033,Pokhara,Regular,Furniture,Office Chair
+O5510,2025-04-14,C1172,P103,3,0.05,Delivered,Mobile App,eSewa,3500.0,9975.0,2025.0,April,10500.0,9975.0,Customer_172,Lalitpur,Regular,Electronics,Headphones
+O5511,2025-01-23,C1017,P110,1,0.1,Returned,Mobile App,eSewa,8500.0,7650.0,2025.0,January,8500.0,7650.0,Customer_017,Bhaktapur,Regular,Accessories,Watch
+O5512,2025-07-24,C1087,P109,4,0.05,Delivered,Website,Khalti,1200.0,4560.0,2025.0,July,4800.0,4560.0,Customer_087,Biratnagar,Regular,Fashion,T-Shirt
+O5513,2025-04-02,C1151,P103,1,0.15,Processing,Mobile App,Khalti,3500.0,2975.0,2025.0,April,3500.0,2975.0,Customer_151,Chitwan,Premium,Electronics,Headphones
+O5514,2025-10-17,C1172,P109,2,0.0,Delivered,Website,Cash on Delivery,1200.0,2400.0,2025.0,October,2400.0,2400.0,Customer_172,Lalitpur,Regular,Fashion,T-Shirt
+O5515,2025-08-02,C1027,P109,2,0.2,Delivered,Mobile App,Card,1200.0,1920.0,2025.0,August,2400.0,1920.0,Customer_027,Lalitpur,Regular,Fashion,T-Shirt
+O5516,2025-10-14,C1030,P107,3,0.15,Returned,Website,eSewa,900.0,2295.0,2025.0,October,2700.0,2295.0,Customer_030,Biratnagar,Regular,Accessories,Water Bottle
+O5517,2025-08-20,C1068,P107,3,0.15,Delivered,Marketplace,Card,900.0,2295.0,2025.0,August,2700.0,2295.0,Customer_068,Pokhara,Regular,Accessories,Water Bottle
+O5518,2025-06-10,C1100,P112,4,0.05,Delivered,Mobile App,Card,9500.0,36100.0,2025.0,June,38000.0,36100.0,Customer_100,Dharan,Premium,Furniture,Bookshelf
+O5519,2025-11-11,C1173,P106,4,0.15,Delivered,Marketplace,Cash on Delivery,2800.0,9520.0,2025.0,November,11200.0,9520.0,Customer_173,Kathmandu,Regular,Accessories,Backpack
+O5520,2025-06-23,C1038,P105,1,0.0,Delivered,Mobile App,Cash on Delivery,18000.0,18000.0,2025.0,June,18000.0,18000.0,Customer_038,Lalitpur,Regular,Furniture,Desk

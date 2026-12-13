@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Unit_Price_NPR,Unit_Cost_NPR
+P101,Laptop,Electronics,65000,18
+P102,Smartphone,Electronics,42000,25
+P103,Headphones,Electronics,3500,60
+P104,Office Chair,Furniture,12500,22
+P105,Desk,Furniture,18000,15
+P106,Backpack,Accessories,2800,75
+P107,Water Bottle,Accessories,900,120
+P108,Running Shoes,Fashion,6500,40
+P109,T-Shirt,Fashion,1200,100
+P110,Watch,Accessory,8500,30
+P111,Tablet,Electronics,28000,20
+P112,Bookshelf,Furniture,9500,17
